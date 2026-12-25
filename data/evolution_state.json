@@ -1,1001 +1,6 @@
 {
-  "cycle": 81,
+  "cycle": 82,
   "events": [
-    {
-      "best_challenger": {
-        "evaluation": {
-          "confirmations": 1,
-          "genome": {
-            "generation": 4,
-            "genome_id": "trend-g4-43f9d4c95a",
-            "params": {
-              "fast": 30,
-              "slow": 64
-            },
-            "parent_id": "trend-g3-b376585e02",
-            "strategy": "Trend"
-          },
-          "primary_oos_return": -0.013085524484182653,
-          "primary_profit_factor": 0.0,
-          "primary_trades": 3,
-          "score": 31.79,
-          "symbol": "BTC",
-          "timeframes": {
-            "15m": {
-              "cost_2x_positive": true,
-              "cost_3x_positive": true,
-              "max_drawdown": 0.0730580782008472,
-              "oos_return": 0.030371174438953874,
-              "profit_factor": 2.6875638978702656,
-              "return": 0.07991315757105788,
-              "score": 79.54,
-              "sharpe": 6.519644231750179,
-              "stress_passes": 4,
-              "trades": 5
-            },
-            "1h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.1338346563209244,
-              "oos_return": -0.013085524484182653,
-              "profit_factor": 0.0,
-              "return": -0.07272157118628642,
-              "score": 0.0,
-              "sharpe": -2.144732755800978,
-              "stress_passes": 0,
-              "trades": 3
-            },
-            "4h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.09986272333798529,
-              "oos_return": 0.03824498055838377,
-              "profit_factor": 1.0811528659604264,
-              "return": 0.0036672557143868634,
-              "score": 47.63,
-              "sharpe": 0.15101719383684806,
-              "stress_passes": 2,
-              "trades": 6
-            }
-          },
-          "worst_drawdown": 0.1338346563209244
-        },
-        "genome": {
-          "generation": 4,
-          "genome_id": "trend-g4-43f9d4c95a",
-          "params": {
-            "fast": 30,
-            "slow": 64
-          },
-          "parent_id": "trend-g3-b376585e02",
-          "strategy": "Trend"
-        },
-        "prosecution": {
-          "checks": {
-            "confirmations": false,
-            "cost_2x": false,
-            "primary_oos": false,
-            "score_floor": false,
-            "trade_count": false,
-            "worst_drawdown": true
-          },
-          "failed": [
-            "confirmations",
-            "primary_oos",
-            "cost_2x",
-            "trade_count",
-            "score_floor"
-          ],
-          "passed": false
-        }
-      },
-      "cycle": 67,
-      "family": "BTC:Trend",
-      "incumbent_after": "trend-g3-b376585e02",
-      "incumbent_before": "trend-g3-b376585e02",
-      "incumbent_score": 27.84,
-      "role_trace": [
-        {
-          "event": "incumbent_loaded",
-          "genome_id": "trend-g3-b376585e02",
-          "role": "HUNTER"
-        },
-        {
-          "event": "memory_bias_loaded",
-          "memory_size": 500,
-          "parameter_votes": {
-            "fast": 139.33,
-            "slow": 161.35000000000002
-          },
-          "role": "ARCHIVIST"
-        },
-        {
-          "event": "challengers_tested",
-          "passed": 0,
-          "role": "PROSECUTOR",
-          "tested": 6
-        },
-        {
-          "event": "KEEP_INCUMBENT",
-          "reason": "challenger failed prosecutor gates",
-          "role": "JUDGE",
-          "winner": "trend-g3-b376585e02"
-        }
-      ],
-      "status": "ELIMINATED",
-      "strikes": 58
-    },
-    {
-      "best_challenger": {
-        "evaluation": {
-          "confirmations": 0,
-          "genome": {
-            "generation": 2,
-            "genome_id": "momentum-g2-d0edf2d17e",
-            "params": {
-              "lookback": 17,
-              "min_return": -0.006,
-              "slow": 72
-            },
-            "parent_id": "momentum-g1-ba37e3522c",
-            "strategy": "Momentum"
-          },
-          "primary_oos_return": 0.015331431436920395,
-          "primary_profit_factor": 0.31316190677321154,
-          "primary_trades": 19,
-          "score": 17.79,
-          "symbol": "BTC",
-          "timeframes": {
-            "15m": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.09844786171038289,
-              "oos_return": 0.03284215358671272,
-              "profit_factor": 0.7607004843670034,
-              "return": -0.04537594217700547,
-              "score": 30.81,
-              "sharpe": -3.710530978013518,
-              "stress_passes": 1,
-              "trades": 27
-            },
-            "1h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.11366614127665697,
-              "oos_return": 0.015331431436920395,
-              "profit_factor": 0.31316190677321154,
-              "return": -0.08766290253898457,
-              "score": 20.17,
-              "sharpe": -3.00504511192794,
-              "stress_passes": 1,
-              "trades": 19
-            },
-            "4h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.1599259004658753,
-              "oos_return": -0.019112684592726747,
-              "profit_factor": 0.37660787476475066,
-              "return": -0.12611847651662977,
-              "score": 0.0,
-              "sharpe": -2.0043923311188174,
-              "stress_passes": 0,
-              "trades": 21
-            }
-          },
-          "worst_drawdown": 0.1599259004658753
-        },
-        "genome": {
-          "generation": 2,
-          "genome_id": "momentum-g2-d0edf2d17e",
-          "params": {
-            "lookback": 17,
-            "min_return": -0.006,
-            "slow": 72
-          },
-          "parent_id": "momentum-g1-ba37e3522c",
-          "strategy": "Momentum"
-        },
-        "prosecution": {
-          "checks": {
-            "confirmations": false,
-            "cost_2x": false,
-            "primary_oos": true,
-            "score_floor": false,
-            "trade_count": true,
-            "worst_drawdown": true
-          },
-          "failed": [
-            "confirmations",
-            "cost_2x",
-            "score_floor"
-          ],
-          "passed": false
-        }
-      },
-      "cycle": 67,
-      "family": "BTC:Momentum",
-      "incumbent_after": "momentum-g1-ba37e3522c",
-      "incumbent_before": "momentum-g1-ba37e3522c",
-      "incumbent_score": 12.51,
-      "role_trace": [
-        {
-          "event": "incumbent_loaded",
-          "genome_id": "momentum-g1-ba37e3522c",
-          "role": "HUNTER"
-        },
-        {
-          "event": "memory_bias_loaded",
-          "memory_size": 506,
-          "parameter_votes": {
-            "lookback": 169.91000000000003,
-            "min_return": 11.629999999999985,
-            "slow": 134.85
-          },
-          "role": "ARCHIVIST"
-        },
-        {
-          "event": "challengers_tested",
-          "passed": 0,
-          "role": "PROSECUTOR",
-          "tested": 6
-        },
-        {
-          "event": "KEEP_INCUMBENT",
-          "reason": "challenger failed prosecutor gates",
-          "role": "JUDGE",
-          "winner": "momentum-g1-ba37e3522c"
-        }
-      ],
-      "status": "ELIMINATED",
-      "strikes": 64
-    },
-    {
-      "best_challenger": {
-        "evaluation": {
-          "confirmations": 0,
-          "genome": {
-            "generation": 1,
-            "genome_id": "mean-reversion-g1-6ffa7f7b36",
-            "params": {
-              "entry_z": -1.4,
-              "exit_z": 0.05,
-              "lookback": 28
-            },
-            "parent_id": "mean-reversion-g0-2326211c8f",
-            "strategy": "Mean Reversion"
-          },
-          "primary_oos_return": -0.2577459879642986,
-          "primary_profit_factor": 0.1902008351856431,
-          "primary_trades": 12,
-          "score": 4.87,
-          "symbol": "BTC",
-          "timeframes": {
-            "15m": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.16032332983751152,
-              "oos_return": 0.0166373769947592,
-              "profit_factor": 0.9324304489501135,
-              "return": -0.019716898704062902,
-              "score": 19.49,
-              "sharpe": -0.5287852376447251,
-              "stress_passes": 1,
-              "trades": 15
-            },
-            "1h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.3707677781759088,
-              "oos_return": -0.2577459879642986,
-              "profit_factor": 0.1902008351856431,
-              "return": -0.3274052787903241,
-              "score": 0.0,
-              "sharpe": -6.911568405472816,
-              "stress_passes": 0,
-              "trades": 12
-            },
-            "4h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.3802208339460129,
-              "oos_return": -0.27888561565324266,
-              "profit_factor": 0.4706404372904026,
-              "return": -0.21368137041850221,
-              "score": 0.0,
-              "sharpe": -1.7522265680268194,
-              "stress_passes": 0,
-              "trades": 16
-            }
-          },
-          "worst_drawdown": 0.3802208339460129
-        },
-        "genome": {
-          "generation": 1,
-          "genome_id": "mean-reversion-g1-6ffa7f7b36",
-          "params": {
-            "entry_z": -1.4,
-            "exit_z": 0.05,
-            "lookback": 28
-          },
-          "parent_id": "mean-reversion-g0-2326211c8f",
-          "strategy": "Mean Reversion"
-        },
-        "prosecution": {
-          "checks": {
-            "confirmations": false,
-            "cost_2x": false,
-            "primary_oos": false,
-            "score_floor": false,
-            "trade_count": true,
-            "worst_drawdown": false
-          },
-          "failed": [
-            "confirmations",
-            "primary_oos",
-            "worst_drawdown",
-            "cost_2x",
-            "score_floor"
-          ],
-          "passed": false
-        }
-      },
-      "cycle": 67,
-      "family": "BTC:Mean Reversion",
-      "incumbent_after": "mean-reversion-g0-2326211c8f",
-      "incumbent_before": "mean-reversion-g0-2326211c8f",
-      "incumbent_score": 0.0,
-      "role_trace": [
-        {
-          "event": "incumbent_loaded",
-          "genome_id": "mean-reversion-g0-2326211c8f",
-          "role": "HUNTER"
-        },
-        {
-          "event": "memory_bias_loaded",
-          "memory_size": 512,
-          "parameter_votes": {
-            "entry_z": 0.6,
-            "exit_z": 0.66,
-            "lookback": 0.66
-          },
-          "role": "ARCHIVIST"
-        },
-        {
-          "event": "challengers_tested",
-          "passed": 0,
-          "role": "PROSECUTOR",
-          "tested": 6
-        },
-        {
-          "event": "KEEP_INCUMBENT",
-          "reason": "challenger failed prosecutor gates",
-          "role": "JUDGE",
-          "winner": "mean-reversion-g0-2326211c8f"
-        }
-      ],
-      "status": "ELIMINATED",
-      "strikes": 67
-    },
-    {
-      "best_challenger": {
-        "evaluation": {
-          "confirmations": 1,
-          "genome": {
-            "generation": 2,
-            "genome_id": "breakout-g2-70e6a3160f",
-            "params": {
-              "entry": 48,
-              "exit": 4
-            },
-            "parent_id": "breakout-g1-445e321ae6",
-            "strategy": "Breakout"
-          },
-          "primary_oos_return": 0.034136126451437265,
-          "primary_profit_factor": 0.43590055133664374,
-          "primary_trades": 10,
-          "score": 50.8,
-          "symbol": "BTC",
-          "timeframes": {
-            "15m": {
-              "cost_2x_positive": true,
-              "cost_3x_positive": true,
-              "max_drawdown": 0.031558221890269134,
-              "oos_return": 0.01845616442682685,
-              "profit_factor": 4.1699087893213465,
-              "return": 0.05224102516354501,
-              "score": 91.16,
-              "sharpe": 7.73177771569641,
-              "stress_passes": 4,
-              "trades": 9
-            },
-            "1h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.08184615425093755,
-              "oos_return": 0.034136126451437265,
-              "profit_factor": 0.43590055133664374,
-              "return": -0.04929297926021636,
-              "score": 29.08,
-              "sharpe": -3.2596985642703755,
-              "stress_passes": 1,
-              "trades": 10
-            },
-            "4h": {
-              "cost_2x_positive": true,
-              "cost_3x_positive": true,
-              "max_drawdown": 0.07189592720568816,
-              "oos_return": 0.0,
-              "profit_factor": 1.4674324612110492,
-              "return": 0.031454493639858194,
-              "score": 53.87,
-              "sharpe": 0.8166219990263985,
-              "stress_passes": 3,
-              "trades": 9
-            }
-          },
-          "worst_drawdown": 0.08184615425093755
-        },
-        "genome": {
-          "generation": 2,
-          "genome_id": "breakout-g2-70e6a3160f",
-          "params": {
-            "entry": 48,
-            "exit": 4
-          },
-          "parent_id": "breakout-g1-445e321ae6",
-          "strategy": "Breakout"
-        },
-        "prosecution": {
-          "checks": {
-            "confirmations": false,
-            "cost_2x": true,
-            "primary_oos": true,
-            "score_floor": false,
-            "trade_count": true,
-            "worst_drawdown": true
-          },
-          "failed": [
-            "confirmations",
-            "score_floor"
-          ],
-          "passed": false
-        }
-      },
-      "cycle": 67,
-      "family": "BTC:Breakout",
-      "incumbent_after": "breakout-g1-445e321ae6",
-      "incumbent_before": "breakout-g1-445e321ae6",
-      "incumbent_score": 33.71,
-      "role_trace": [
-        {
-          "event": "incumbent_loaded",
-          "genome_id": "breakout-g1-445e321ae6",
-          "role": "HUNTER"
-        },
-        {
-          "event": "memory_bias_loaded",
-          "memory_size": 518,
-          "parameter_votes": {
-            "entry": 209.45,
-            "exit": -58.81
-          },
-          "role": "ARCHIVIST"
-        },
-        {
-          "event": "challengers_tested",
-          "passed": 0,
-          "role": "PROSECUTOR",
-          "tested": 6
-        },
-        {
-          "event": "KEEP_INCUMBENT",
-          "reason": "challenger failed prosecutor gates",
-          "role": "JUDGE",
-          "winner": "breakout-g1-445e321ae6"
-        }
-      ],
-      "status": "ELIMINATED",
-      "strikes": 55
-    },
-    {
-      "best_challenger": {
-        "evaluation": {
-          "confirmations": 1,
-          "genome": {
-            "generation": 1,
-            "genome_id": "trend-g1-ad3512ea94",
-            "params": {
-              "fast": 21,
-              "slow": 62
-            },
-            "parent_id": "trend-g0-c0b9781be1",
-            "strategy": "Trend"
-          },
-          "primary_oos_return": -0.055366651194340366,
-          "primary_profit_factor": 0.0,
-          "primary_trades": 5,
-          "score": 21.1,
-          "symbol": "ETH",
-          "timeframes": {
-            "15m": {
-              "cost_2x_positive": true,
-              "cost_3x_positive": true,
-              "max_drawdown": 0.05566167461912053,
-              "oos_return": 0.030399266719471685,
-              "profit_factor": 1.985390001339441,
-              "return": 0.05303396893419876,
-              "score": 84.41,
-              "sharpe": 4.782323877657025,
-              "stress_passes": 4,
-              "trades": 5
-            },
-            "1h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.1394207673673553,
-              "oos_return": -0.055366651194340366,
-              "profit_factor": 0.0,
-              "return": -0.108390890776206,
-              "score": 0.0,
-              "sharpe": -3.341438064575243,
-              "stress_passes": 0,
-              "trades": 5
-            },
-            "4h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.19249969118981303,
-              "oos_return": 0.0,
-              "profit_factor": 0.1363130790895785,
-              "return": -0.156040393299949,
-              "score": 0.0,
-              "sharpe": -1.9363014912127585,
-              "stress_passes": 0,
-              "trades": 7
-            }
-          },
-          "worst_drawdown": 0.19249969118981303
-        },
-        "genome": {
-          "generation": 1,
-          "genome_id": "trend-g1-ad3512ea94",
-          "params": {
-            "fast": 21,
-            "slow": 62
-          },
-          "parent_id": "trend-g0-c0b9781be1",
-          "strategy": "Trend"
-        },
-        "prosecution": {
-          "checks": {
-            "confirmations": false,
-            "cost_2x": false,
-            "primary_oos": false,
-            "score_floor": false,
-            "trade_count": true,
-            "worst_drawdown": true
-          },
-          "failed": [
-            "confirmations",
-            "primary_oos",
-            "cost_2x",
-            "score_floor"
-          ],
-          "passed": false
-        }
-      },
-      "cycle": 67,
-      "family": "ETH:Trend",
-      "incumbent_after": "trend-g0-c0b9781be1",
-      "incumbent_before": "trend-g0-c0b9781be1",
-      "incumbent_score": 19.82,
-      "role_trace": [
-        {
-          "event": "incumbent_loaded",
-          "genome_id": "trend-g0-c0b9781be1",
-          "role": "HUNTER"
-        },
-        {
-          "event": "memory_bias_loaded",
-          "memory_size": 524,
-          "parameter_votes": {
-            "fast": 135.79,
-            "slow": 157.25
-          },
-          "role": "ARCHIVIST"
-        },
-        {
-          "event": "challengers_tested",
-          "passed": 0,
-          "role": "PROSECUTOR",
-          "tested": 6
-        },
-        {
-          "event": "KEEP_INCUMBENT",
-          "reason": "challenger failed prosecutor gates",
-          "role": "JUDGE",
-          "winner": "trend-g0-c0b9781be1"
-        }
-      ],
-      "status": "ELIMINATED",
-      "strikes": 67
-    },
-    {
-      "best_challenger": {
-        "evaluation": {
-          "confirmations": 1,
-          "genome": {
-            "generation": 1,
-            "genome_id": "momentum-g1-91fcdf6f06",
-            "params": {
-              "lookback": 25,
-              "min_return": 0.004,
-              "slow": 56
-            },
-            "parent_id": "momentum-g0-42ed5f7974",
-            "strategy": "Momentum"
-          },
-          "primary_oos_return": -0.023974473286467624,
-          "primary_profit_factor": 0.23857687391690882,
-          "primary_trades": 25,
-          "score": 20.94,
-          "symbol": "ETH",
-          "timeframes": {
-            "15m": {
-              "cost_2x_positive": true,
-              "cost_3x_positive": true,
-              "max_drawdown": 0.0579512357576889,
-              "oos_return": 0.02478432472539782,
-              "profit_factor": 1.980896668135467,
-              "return": 0.06752312385217185,
-              "score": 83.77,
-              "sharpe": 5.800370527737733,
-              "stress_passes": 4,
-              "trades": 19
-            },
-            "1h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.17474917162091974,
-              "oos_return": -0.023974473286467624,
-              "profit_factor": 0.23857687391690882,
-              "return": -0.15532257581226772,
-              "score": 0.0,
-              "sharpe": -5.111063974115553,
-              "stress_passes": 0,
-              "trades": 25
-            },
-            "4h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.2541226530423617,
-              "oos_return": -0.05065491781411591,
-              "profit_factor": 0.12744121270109307,
-              "return": -0.2526851967136484,
-              "score": 0.0,
-              "sharpe": -3.2854419641165875,
-              "stress_passes": 0,
-              "trades": 28
-            }
-          },
-          "worst_drawdown": 0.2541226530423617
-        },
-        "genome": {
-          "generation": 1,
-          "genome_id": "momentum-g1-91fcdf6f06",
-          "params": {
-            "lookback": 25,
-            "min_return": 0.004,
-            "slow": 56
-          },
-          "parent_id": "momentum-g0-42ed5f7974",
-          "strategy": "Momentum"
-        },
-        "prosecution": {
-          "checks": {
-            "confirmations": false,
-            "cost_2x": false,
-            "primary_oos": false,
-            "score_floor": false,
-            "trade_count": true,
-            "worst_drawdown": false
-          },
-          "failed": [
-            "confirmations",
-            "primary_oos",
-            "worst_drawdown",
-            "cost_2x",
-            "score_floor"
-          ],
-          "passed": false
-        }
-      },
-      "cycle": 67,
-      "family": "ETH:Momentum",
-      "incumbent_after": "momentum-g0-42ed5f7974",
-      "incumbent_before": "momentum-g0-42ed5f7974",
-      "incumbent_score": 20.66,
-      "role_trace": [
-        {
-          "event": "incumbent_loaded",
-          "genome_id": "momentum-g0-42ed5f7974",
-          "role": "HUNTER"
-        },
-        {
-          "event": "memory_bias_loaded",
-          "memory_size": 530,
-          "parameter_votes": {
-            "lookback": 149.75,
-            "min_return": -11.389999999999997,
-            "slow": 114.77000000000001
-          },
-          "role": "ARCHIVIST"
-        },
-        {
-          "event": "challengers_tested",
-          "passed": 0,
-          "role": "PROSECUTOR",
-          "tested": 6
-        },
-        {
-          "event": "KEEP_INCUMBENT",
-          "reason": "challenger failed prosecutor gates",
-          "role": "JUDGE",
-          "winner": "momentum-g0-42ed5f7974"
-        }
-      ],
-      "status": "ELIMINATED",
-      "strikes": 67
-    },
-    {
-      "best_challenger": {
-        "evaluation": {
-          "confirmations": 0,
-          "genome": {
-            "generation": 1,
-            "genome_id": "mean-reversion-g1-f8df5f4b62",
-            "params": {
-              "entry_z": -1.4,
-              "exit_z": -0.15,
-              "lookback": 28
-            },
-            "parent_id": "mean-reversion-g0-2326211c8f",
-            "strategy": "Mean Reversion"
-          },
-          "primary_oos_return": -0.10982409774668134,
-          "primary_profit_factor": 0.45454452142695817,
-          "primary_trades": 16,
-          "score": 5.97,
-          "symbol": "ETH",
-          "timeframes": {
-            "15m": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.13839630619589438,
-              "oos_return": 0.034528876556969346,
-              "profit_factor": 0.8826105904850653,
-              "return": -0.018128711924927154,
-              "score": 23.89,
-              "sharpe": -0.5985503215470677,
-              "stress_passes": 1,
-              "trades": 17
-            },
-            "1h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.24208044624847813,
-              "oos_return": -0.10982409774668134,
-              "profit_factor": 0.45454452142695817,
-              "return": -0.17215459211800854,
-              "score": 0.0,
-              "sharpe": -2.979579426084655,
-              "stress_passes": 0,
-              "trades": 16
-            },
-            "4h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.31299234251495944,
-              "oos_return": -0.19818639613525646,
-              "profit_factor": 1.0385754271084795,
-              "return": -0.008313157411713124,
-              "score": 0.0,
-              "sharpe": 0.1562776807814782,
-              "stress_passes": 0,
-              "trades": 18
-            }
-          },
-          "worst_drawdown": 0.31299234251495944
-        },
-        "genome": {
-          "generation": 1,
-          "genome_id": "mean-reversion-g1-f8df5f4b62",
-          "params": {
-            "entry_z": -1.4,
-            "exit_z": -0.15,
-            "lookback": 28
-          },
-          "parent_id": "mean-reversion-g0-2326211c8f",
-          "strategy": "Mean Reversion"
-        },
-        "prosecution": {
-          "checks": {
-            "confirmations": false,
-            "cost_2x": false,
-            "primary_oos": false,
-            "score_floor": false,
-            "trade_count": true,
-            "worst_drawdown": false
-          },
-          "failed": [
-            "confirmations",
-            "primary_oos",
-            "worst_drawdown",
-            "cost_2x",
-            "score_floor"
-          ],
-          "passed": false
-        }
-      },
-      "cycle": 67,
-      "family": "ETH:Mean Reversion",
-      "incumbent_after": "mean-reversion-g0-2326211c8f",
-      "incumbent_before": "mean-reversion-g0-2326211c8f",
-      "incumbent_score": 9.62,
-      "role_trace": [
-        {
-          "event": "incumbent_loaded",
-          "genome_id": "mean-reversion-g0-2326211c8f",
-          "role": "HUNTER"
-        },
-        {
-          "event": "memory_bias_loaded",
-          "memory_size": 536,
-          "parameter_votes": {
-            "entry_z": -4.57,
-            "exit_z": 12.23,
-            "lookback": 12.23
-          },
-          "role": "ARCHIVIST"
-        },
-        {
-          "event": "challengers_tested",
-          "passed": 0,
-          "role": "PROSECUTOR",
-          "tested": 6
-        },
-        {
-          "event": "KEEP_INCUMBENT",
-          "reason": "challenger failed prosecutor gates",
-          "role": "JUDGE",
-          "winner": "mean-reversion-g0-2326211c8f"
-        }
-      ],
-      "status": "ELIMINATED",
-      "strikes": 67
-    },
-    {
-      "best_challenger": {
-        "evaluation": {
-          "confirmations": 1,
-          "genome": {
-            "generation": 2,
-            "genome_id": "breakout-g2-b83d61947a",
-            "params": {
-              "entry": 32,
-              "exit": 13
-            },
-            "parent_id": "breakout-g1-79f4f2d842",
-            "strategy": "Breakout"
-          },
-          "primary_oos_return": 0.009877772310556976,
-          "primary_profit_factor": 0.2486642269057073,
-          "primary_trades": 8,
-          "score": 37.02,
-          "symbol": "ETH",
-          "timeframes": {
-            "15m": {
-              "cost_2x_positive": true,
-              "cost_3x_positive": true,
-              "max_drawdown": 0.06985410091737265,
-              "oos_return": 0.02831580468534778,
-              "profit_factor": 1.3916979039768254,
-              "return": 0.025894164210324755,
-              "score": 80.44,
-              "sharpe": 2.760202608699306,
-              "stress_passes": 4,
-              "trades": 7
-            },
-            "1h": {
-              "cost_2x_positive": false,
-              "cost_3x_positive": false,
-              "max_drawdown": 0.1167072659671825,
-              "oos_return": 0.009877772310556976,
-              "profit_factor": 0.2486642269057073,
-              "return": -0.07197362103732818,
-              "score": 19.32,
-              "sharpe": -2.1429927408170135,
-              "stress_passes": 1,
-              "trades": 8
-            },
-            "4h": {
-              "cost_2x_positive": true,
-              "cost_3x_positive": true,
-              "max_drawdown": 0.16779120965624383,
-              "oos_return": 0.0,
-              "profit_factor": 1.7304743107009923,
-              "return": 0.09486265600026367,
-              "score": 29.0,
-              "sharpe": 1.0212816453055695,
-              "stress_passes": 3,
-              "trades": 7
-            }
-          },
-          "worst_drawdown": 0.16779120965624383
-        },
-        "genome": {
-          "generation": 2,
-          "genome_id": "breakout-g2-b83d61947a",
-          "params": {
-            "entry": 32,
-            "exit": 13
-          },
-          "parent_id": "breakout-g1-79f4f2d842",
-          "strategy": "Breakout"
-        },
-        "prosecution": {
-          "checks": {
-            "confirmations": false,
-            "cost_2x": true,
-            "primary_oos": true,
-            "score_floor": false,
-            "trade_count": true,
-            "worst_drawdown": true
-          },
-          "failed": [
-            "confirmations",
-            "score_floor"
-          ],
-          "passed": false
-        }
-      },
-      "cycle": 67,
-      "family": "ETH:Breakout",
-      "incumbent_after": "breakout-g1-79f4f2d842",
-      "incumbent_before": "breakout-g1-79f4f2d842",
-      "incumbent_score": 35.57,
-      "role_trace": [
-        {
-          "event": "incumbent_loaded",
-          "genome_id": "breakout-g1-79f4f2d842",
-          "role": "HUNTER"
-        },
-        {
-          "event": "memory_bias_loaded",
-          "memory_size": 542,
-          "parameter_votes": {
-            "entry": 255.26999999999998,
-            "exit": -95.07000000000001
-          },
-          "role": "ARCHIVIST"
-        },
-        {
-          "event": "challengers_tested",
-          "passed": 0,
-          "role": "PROSECUTOR",
-          "tested": 6
-        },
-        {
-          "event": "KEEP_INCUMBENT",
-          "reason": "challenger failed prosecutor gates",
-          "role": "JUDGE",
-          "winner": "breakout-g1-79f4f2d842"
-        }
-      ],
-      "status": "ELIMINATED",
-      "strikes": 54
-    },
     {
       "best_challenger": {
         "evaluation": {
@@ -14930,11 +13935,998 @@
       ],
       "status": "ELIMINATED",
       "strikes": 68
+    },
+    {
+      "best_challenger": {
+        "evaluation": {
+          "confirmations": 1,
+          "genome": {
+            "generation": 4,
+            "genome_id": "trend-g4-af4c0bc059",
+            "params": {
+              "fast": 25,
+              "slow": 47
+            },
+            "parent_id": "trend-g3-b376585e02",
+            "strategy": "Trend"
+          },
+          "primary_oos_return": 0.05484970686640378,
+          "primary_profit_factor": 0.3668399465372695,
+          "primary_trades": 8,
+          "score": 34.08,
+          "symbol": "BTC",
+          "timeframes": {
+            "15m": {
+              "cost_2x_positive": true,
+              "cost_3x_positive": true,
+              "max_drawdown": 0.05347296700140114,
+              "oos_return": 0.04688472492835549,
+              "profit_factor": 1.9320955393204031,
+              "return": 0.04875161849647025,
+              "score": 85.03,
+              "sharpe": 5.410318437829638,
+              "stress_passes": 4,
+              "trades": 8
+            },
+            "1h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.10665262104966511,
+              "oos_return": 0.05484970686640378,
+              "profit_factor": 0.3668399465372695,
+              "return": -0.021537917742528667,
+              "score": 22.14,
+              "sharpe": -0.42292764267870514,
+              "stress_passes": 1,
+              "trades": 8
+            },
+            "4h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.19306442135207635,
+              "oos_return": 0.03904622510921252,
+              "profit_factor": 0.1801352016167351,
+              "return": -0.07836113070071316,
+              "score": 7.0,
+              "sharpe": -0.9873173119232072,
+              "stress_passes": 1,
+              "trades": 7
+            }
+          },
+          "worst_drawdown": 0.19306442135207635
+        },
+        "genome": {
+          "generation": 4,
+          "genome_id": "trend-g4-af4c0bc059",
+          "params": {
+            "fast": 25,
+            "slow": 47
+          },
+          "parent_id": "trend-g3-b376585e02",
+          "strategy": "Trend"
+        },
+        "prosecution": {
+          "checks": {
+            "confirmations": false,
+            "cost_2x": false,
+            "primary_oos": true,
+            "score_floor": false,
+            "trade_count": true,
+            "worst_drawdown": true
+          },
+          "failed": [
+            "confirmations",
+            "cost_2x",
+            "score_floor"
+          ],
+          "passed": false
+        }
+      },
+      "cycle": 82,
+      "family": "BTC:Trend",
+      "incumbent_after": "trend-g3-b376585e02",
+      "incumbent_before": "trend-g3-b376585e02",
+      "incumbent_score": 27.99,
+      "role_trace": [
+        {
+          "event": "incumbent_loaded",
+          "genome_id": "trend-g3-b376585e02",
+          "role": "HUNTER"
+        },
+        {
+          "event": "memory_bias_loaded",
+          "memory_size": 500,
+          "parameter_votes": {
+            "fast": -26.04,
+            "slow": -32.08
+          },
+          "role": "ARCHIVIST"
+        },
+        {
+          "event": "challengers_tested",
+          "passed": 0,
+          "role": "PROSECUTOR",
+          "tested": 6
+        },
+        {
+          "event": "KEEP_INCUMBENT",
+          "reason": "challenger failed prosecutor gates",
+          "role": "JUDGE",
+          "winner": "trend-g3-b376585e02"
+        }
+      ],
+      "status": "ELIMINATED",
+      "strikes": 73
+    },
+    {
+      "best_challenger": {
+        "evaluation": {
+          "confirmations": 0,
+          "genome": {
+            "generation": 2,
+            "genome_id": "momentum-g2-6ae6382fac",
+            "params": {
+              "lookback": 6,
+              "min_return": 0.002,
+              "slow": 68
+            },
+            "parent_id": "momentum-g1-ba37e3522c",
+            "strategy": "Momentum"
+          },
+          "primary_oos_return": 0.00048102681811723613,
+          "primary_profit_factor": 0.8880643776573206,
+          "primary_trades": 36,
+          "score": 42.27,
+          "symbol": "BTC",
+          "timeframes": {
+            "15m": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.05375253606030039,
+              "oos_return": 0.028209055940799477,
+              "profit_factor": 1.281740867147879,
+              "return": 0.02692771462958965,
+              "score": 72.95,
+              "sharpe": 3.42176533325858,
+              "stress_passes": 2,
+              "trades": 46
+            },
+            "1h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.06521255609915111,
+              "oos_return": 0.00048102681811723613,
+              "profit_factor": 0.8880643776573206,
+              "return": -0.0106239113584643,
+              "score": 44.57,
+              "sharpe": -0.28796789012252033,
+              "stress_passes": 1,
+              "trades": 36
+            },
+            "4h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.2049657156596052,
+              "oos_return": 0.008254746576317862,
+              "profit_factor": 0.4203280339462371,
+              "return": -0.08886674409014494,
+              "score": 7.0,
+              "sharpe": -1.3736172125739092,
+              "stress_passes": 1,
+              "trades": 27
+            }
+          },
+          "worst_drawdown": 0.2049657156596052
+        },
+        "genome": {
+          "generation": 2,
+          "genome_id": "momentum-g2-6ae6382fac",
+          "params": {
+            "lookback": 6,
+            "min_return": 0.002,
+            "slow": 68
+          },
+          "parent_id": "momentum-g1-ba37e3522c",
+          "strategy": "Momentum"
+        },
+        "prosecution": {
+          "checks": {
+            "confirmations": false,
+            "cost_2x": false,
+            "primary_oos": true,
+            "score_floor": false,
+            "trade_count": true,
+            "worst_drawdown": false
+          },
+          "failed": [
+            "confirmations",
+            "worst_drawdown",
+            "cost_2x",
+            "score_floor"
+          ],
+          "passed": false
+        }
+      },
+      "cycle": 82,
+      "family": "BTC:Momentum",
+      "incumbent_after": "momentum-g1-ba37e3522c",
+      "incumbent_before": "momentum-g1-ba37e3522c",
+      "incumbent_score": 31.75,
+      "role_trace": [
+        {
+          "event": "incumbent_loaded",
+          "genome_id": "momentum-g1-ba37e3522c",
+          "role": "HUNTER"
+        },
+        {
+          "event": "memory_bias_loaded",
+          "memory_size": 506,
+          "parameter_votes": {
+            "lookback": 19.039999999999996,
+            "min_return": 150.78000000000003,
+            "slow": 56.78000000000003
+          },
+          "role": "ARCHIVIST"
+        },
+        {
+          "event": "challengers_tested",
+          "passed": 0,
+          "role": "PROSECUTOR",
+          "tested": 6
+        },
+        {
+          "event": "KEEP_INCUMBENT",
+          "reason": "challenger failed prosecutor gates",
+          "role": "JUDGE",
+          "winner": "momentum-g1-ba37e3522c"
+        }
+      ],
+      "status": "ELIMINATED",
+      "strikes": 79
+    },
+    {
+      "best_challenger": {
+        "evaluation": {
+          "confirmations": 1,
+          "genome": {
+            "generation": 1,
+            "genome_id": "mean-reversion-g1-cf5cfd387c",
+            "params": {
+              "entry_z": -1.3,
+              "exit_z": 0.15,
+              "lookback": 22
+            },
+            "parent_id": "mean-reversion-g0-2326211c8f",
+            "strategy": "Mean Reversion"
+          },
+          "primary_oos_return": 0.01754161517751318,
+          "primary_profit_factor": 0.24652085899534315,
+          "primary_trades": 13,
+          "score": 26.74,
+          "symbol": "BTC",
+          "timeframes": {
+            "15m": {
+              "cost_2x_positive": true,
+              "cost_3x_positive": true,
+              "max_drawdown": 0.02510856730162836,
+              "oos_return": 0.024209868694653247,
+              "profit_factor": 4.638901754753913,
+              "return": 0.07153775321916878,
+              "score": 92.97,
+              "sharpe": 10.7449325759946,
+              "stress_passes": 4,
+              "trades": 16
+            },
+            "1h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.3352152117745325,
+              "oos_return": 0.01754161517751318,
+              "profit_factor": 0.24652085899534315,
+              "return": -0.2686238846523984,
+              "score": 7.0,
+              "sharpe": -5.955428287072042,
+              "stress_passes": 1,
+              "trades": 13
+            },
+            "4h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.3601986501832236,
+              "oos_return": -0.022737302807812054,
+              "profit_factor": 0.8358826606380596,
+              "return": -0.10048281136161641,
+              "score": 0.0,
+              "sharpe": -0.5480552964935087,
+              "stress_passes": 0,
+              "trades": 22
+            }
+          },
+          "worst_drawdown": 0.3601986501832236
+        },
+        "genome": {
+          "generation": 1,
+          "genome_id": "mean-reversion-g1-cf5cfd387c",
+          "params": {
+            "entry_z": -1.3,
+            "exit_z": 0.15,
+            "lookback": 22
+          },
+          "parent_id": "mean-reversion-g0-2326211c8f",
+          "strategy": "Mean Reversion"
+        },
+        "prosecution": {
+          "checks": {
+            "confirmations": false,
+            "cost_2x": false,
+            "primary_oos": true,
+            "score_floor": false,
+            "trade_count": true,
+            "worst_drawdown": false
+          },
+          "failed": [
+            "confirmations",
+            "worst_drawdown",
+            "cost_2x",
+            "score_floor"
+          ],
+          "passed": false
+        }
+      },
+      "cycle": 82,
+      "family": "BTC:Mean Reversion",
+      "incumbent_after": "mean-reversion-g0-2326211c8f",
+      "incumbent_before": "mean-reversion-g0-2326211c8f",
+      "incumbent_score": 23.31,
+      "role_trace": [
+        {
+          "event": "incumbent_loaded",
+          "genome_id": "mean-reversion-g0-2326211c8f",
+          "role": "HUNTER"
+        },
+        {
+          "event": "memory_bias_loaded",
+          "memory_size": 512,
+          "parameter_votes": {
+            "entry_z": -125.03999999999998,
+            "exit_z": -35.08,
+            "lookback": 108.4
+          },
+          "role": "ARCHIVIST"
+        },
+        {
+          "event": "challengers_tested",
+          "passed": 0,
+          "role": "PROSECUTOR",
+          "tested": 6
+        },
+        {
+          "event": "KEEP_INCUMBENT",
+          "reason": "challenger failed prosecutor gates",
+          "role": "JUDGE",
+          "winner": "mean-reversion-g0-2326211c8f"
+        }
+      ],
+      "status": "ELIMINATED",
+      "strikes": 82
+    },
+    {
+      "best_challenger": {
+        "evaluation": {
+          "confirmations": 1,
+          "genome": {
+            "generation": 2,
+            "genome_id": "breakout-g2-f64f3d1bc0",
+            "params": {
+              "entry": 24,
+              "exit": 13
+            },
+            "parent_id": "breakout-g1-445e321ae6",
+            "strategy": "Breakout"
+          },
+          "primary_oos_return": 0.048298182629842756,
+          "primary_profit_factor": 0.7216596874416236,
+          "primary_trades": 11,
+          "score": 46.33,
+          "symbol": "BTC",
+          "timeframes": {
+            "15m": {
+              "cost_2x_positive": true,
+              "cost_3x_positive": true,
+              "max_drawdown": 0.05013447828773954,
+              "oos_return": 0.04493325457238173,
+              "profit_factor": 2.2944199046006992,
+              "return": 0.06089839394386143,
+              "score": 85.96,
+              "sharpe": 7.465630643373025,
+              "stress_passes": 4,
+              "trades": 7
+            },
+            "1h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.08336379776375336,
+              "oos_return": 0.048298182629842756,
+              "profit_factor": 0.7216596874416236,
+              "return": 0.012907328745757951,
+              "score": 49.67,
+              "sharpe": 0.5979565188818845,
+              "stress_passes": 2,
+              "trades": 11
+            },
+            "4h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.2296126986177397,
+              "oos_return": -0.022638609616161376,
+              "profit_factor": 0.16087817441469185,
+              "return": -0.1602538222946569,
+              "score": 0.0,
+              "sharpe": -2.126425959238344,
+              "stress_passes": 0,
+              "trades": 10
+            }
+          },
+          "worst_drawdown": 0.2296126986177397
+        },
+        "genome": {
+          "generation": 2,
+          "genome_id": "breakout-g2-f64f3d1bc0",
+          "params": {
+            "entry": 24,
+            "exit": 13
+          },
+          "parent_id": "breakout-g1-445e321ae6",
+          "strategy": "Breakout"
+        },
+        "prosecution": {
+          "checks": {
+            "confirmations": false,
+            "cost_2x": false,
+            "primary_oos": true,
+            "score_floor": false,
+            "trade_count": true,
+            "worst_drawdown": false
+          },
+          "failed": [
+            "confirmations",
+            "worst_drawdown",
+            "cost_2x",
+            "score_floor"
+          ],
+          "passed": false
+        }
+      },
+      "cycle": 82,
+      "family": "BTC:Breakout",
+      "incumbent_after": "breakout-g1-445e321ae6",
+      "incumbent_before": "breakout-g1-445e321ae6",
+      "incumbent_score": 28.98,
+      "role_trace": [
+        {
+          "event": "incumbent_loaded",
+          "genome_id": "breakout-g1-445e321ae6",
+          "role": "HUNTER"
+        },
+        {
+          "event": "memory_bias_loaded",
+          "memory_size": 518,
+          "parameter_votes": {
+            "entry": 236.62999999999997,
+            "exit": 58.790000000000006
+          },
+          "role": "ARCHIVIST"
+        },
+        {
+          "event": "challengers_tested",
+          "passed": 0,
+          "role": "PROSECUTOR",
+          "tested": 6
+        },
+        {
+          "event": "KEEP_INCUMBENT",
+          "reason": "challenger failed prosecutor gates",
+          "role": "JUDGE",
+          "winner": "breakout-g1-445e321ae6"
+        }
+      ],
+      "status": "ELIMINATED",
+      "strikes": 70
+    },
+    {
+      "best_challenger": {
+        "evaluation": {
+          "confirmations": 1,
+          "genome": {
+            "generation": 1,
+            "genome_id": "trend-g1-a4d1f3ede7",
+            "params": {
+              "fast": 14,
+              "slow": 48
+            },
+            "parent_id": "trend-g0-c0b9781be1",
+            "strategy": "Trend"
+          },
+          "primary_oos_return": 0.09861408040928898,
+          "primary_profit_factor": 0.9454278922640171,
+          "primary_trades": 7,
+          "score": 39.74,
+          "symbol": "ETH",
+          "timeframes": {
+            "15m": {
+              "cost_2x_positive": true,
+              "cost_3x_positive": true,
+              "max_drawdown": 0.08967084901884426,
+              "oos_return": 0.02504781485254859,
+              "profit_factor": 1.48371985393192,
+              "return": 0.04353980971407312,
+              "score": 74.89,
+              "sharpe": 4.36569263825434,
+              "stress_passes": 4,
+              "trades": 8
+            },
+            "1h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.10284793990050922,
+              "oos_return": 0.09861408040928898,
+              "profit_factor": 0.9454278922640171,
+              "return": 0.007018601052609208,
+              "score": 42.04,
+              "sharpe": 0.41339698190419055,
+              "stress_passes": 2,
+              "trades": 7
+            },
+            "4h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.3653940701818357,
+              "oos_return": -0.11938212739682352,
+              "profit_factor": 0.03656671795673425,
+              "return": -0.29413833073398943,
+              "score": 0.0,
+              "sharpe": -3.250455622356831,
+              "stress_passes": 0,
+              "trades": 11
+            }
+          },
+          "worst_drawdown": 0.3653940701818357
+        },
+        "genome": {
+          "generation": 1,
+          "genome_id": "trend-g1-a4d1f3ede7",
+          "params": {
+            "fast": 14,
+            "slow": 48
+          },
+          "parent_id": "trend-g0-c0b9781be1",
+          "strategy": "Trend"
+        },
+        "prosecution": {
+          "checks": {
+            "confirmations": false,
+            "cost_2x": false,
+            "primary_oos": true,
+            "score_floor": false,
+            "trade_count": true,
+            "worst_drawdown": false
+          },
+          "failed": [
+            "confirmations",
+            "worst_drawdown",
+            "cost_2x",
+            "score_floor"
+          ],
+          "passed": false
+        }
+      },
+      "cycle": 82,
+      "family": "ETH:Trend",
+      "incumbent_after": "trend-g0-c0b9781be1",
+      "incumbent_before": "trend-g0-c0b9781be1",
+      "incumbent_score": 57.25,
+      "role_trace": [
+        {
+          "event": "incumbent_loaded",
+          "genome_id": "trend-g0-c0b9781be1",
+          "role": "HUNTER"
+        },
+        {
+          "event": "memory_bias_loaded",
+          "memory_size": 524,
+          "parameter_votes": {
+            "fast": -44.919999999999995,
+            "slow": -20.760000000000005
+          },
+          "role": "ARCHIVIST"
+        },
+        {
+          "event": "challengers_tested",
+          "passed": 0,
+          "role": "PROSECUTOR",
+          "tested": 6
+        },
+        {
+          "event": "KEEP_INCUMBENT",
+          "reason": "challenger failed prosecutor gates",
+          "role": "JUDGE",
+          "winner": "trend-g0-c0b9781be1"
+        }
+      ],
+      "status": "ELIMINATED",
+      "strikes": 82
+    },
+    {
+      "best_challenger": {
+        "evaluation": {
+          "confirmations": 2,
+          "genome": {
+            "generation": 1,
+            "genome_id": "momentum-g1-e0ffc63cc7",
+            "params": {
+              "lookback": 27,
+              "min_return": 0.002,
+              "slow": 56
+            },
+            "parent_id": "momentum-g0-42ed5f7974",
+            "strategy": "Momentum"
+          },
+          "primary_oos_return": 0.10789642959379764,
+          "primary_profit_factor": 1.1340531617553915,
+          "primary_trades": 19,
+          "score": 54.83,
+          "symbol": "ETH",
+          "timeframes": {
+            "15m": {
+              "cost_2x_positive": true,
+              "cost_3x_positive": true,
+              "max_drawdown": 0.07180118807806535,
+              "oos_return": 0.024027513339878848,
+              "profit_factor": 1.610610045401187,
+              "return": 0.05917332920458929,
+              "score": 79.9,
+              "sharpe": 5.876779360957393,
+              "stress_passes": 4,
+              "trades": 19
+            },
+            "1h": {
+              "cost_2x_positive": true,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.0847435616309623,
+              "oos_return": 0.10789642959379764,
+              "profit_factor": 1.1340531617553915,
+              "return": 0.04283214802939406,
+              "score": 69.71,
+              "sharpe": 1.4513513330388912,
+              "stress_passes": 3,
+              "trades": 19
+            },
+            "4h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.1863342961191784,
+              "oos_return": -0.06926870256013262,
+              "profit_factor": 0.39413272336670185,
+              "return": -0.1406822140807774,
+              "score": 0.0,
+              "sharpe": -1.5383022686198322,
+              "stress_passes": 0,
+              "trades": 26
+            }
+          },
+          "worst_drawdown": 0.1863342961191784
+        },
+        "genome": {
+          "generation": 1,
+          "genome_id": "momentum-g1-e0ffc63cc7",
+          "params": {
+            "lookback": 27,
+            "min_return": 0.002,
+            "slow": 56
+          },
+          "parent_id": "momentum-g0-42ed5f7974",
+          "strategy": "Momentum"
+        },
+        "prosecution": {
+          "checks": {
+            "confirmations": true,
+            "cost_2x": true,
+            "primary_oos": true,
+            "score_floor": false,
+            "trade_count": true,
+            "worst_drawdown": true
+          },
+          "failed": [
+            "score_floor"
+          ],
+          "passed": false
+        }
+      },
+      "cycle": 82,
+      "family": "ETH:Momentum",
+      "incumbent_after": "momentum-g0-42ed5f7974",
+      "incumbent_before": "momentum-g0-42ed5f7974",
+      "incumbent_score": 29.34,
+      "role_trace": [
+        {
+          "event": "incumbent_loaded",
+          "genome_id": "momentum-g0-42ed5f7974",
+          "role": "HUNTER"
+        },
+        {
+          "event": "memory_bias_loaded",
+          "memory_size": 530,
+          "parameter_votes": {
+            "lookback": 0.9699999999999971,
+            "min_return": 144.45,
+            "slow": 42.51
+          },
+          "role": "ARCHIVIST"
+        },
+        {
+          "event": "challengers_tested",
+          "passed": 0,
+          "role": "PROSECUTOR",
+          "tested": 6
+        },
+        {
+          "event": "KEEP_INCUMBENT",
+          "reason": "challenger failed prosecutor gates",
+          "role": "JUDGE",
+          "winner": "momentum-g0-42ed5f7974"
+        }
+      ],
+      "status": "ELIMINATED",
+      "strikes": 82
+    },
+    {
+      "best_challenger": {
+        "evaluation": {
+          "confirmations": 2,
+          "genome": {
+            "generation": 1,
+            "genome_id": "mean-reversion-g1-cf5cfd387c",
+            "params": {
+              "entry_z": -1.3,
+              "exit_z": 0.15,
+              "lookback": 22
+            },
+            "parent_id": "mean-reversion-g0-2326211c8f",
+            "strategy": "Mean Reversion"
+          },
+          "primary_oos_return": 0.022086318143826,
+          "primary_profit_factor": 0.621996063680648,
+          "primary_trades": 18,
+          "score": 38.72,
+          "symbol": "ETH",
+          "timeframes": {
+            "15m": {
+              "cost_2x_positive": true,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.039828785659286714,
+              "oos_return": 0.013943545948629676,
+              "profit_factor": 1.809660028600751,
+              "return": 0.022741715349557712,
+              "score": 82.85,
+              "sharpe": 3.4843316179721535,
+              "stress_passes": 3,
+              "trades": 16
+            },
+            "1h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.19396389433313865,
+              "oos_return": 0.022086318143826,
+              "profit_factor": 0.621996063680648,
+              "return": -0.08559441567232184,
+              "score": 8.52,
+              "sharpe": -1.503950975098821,
+              "stress_passes": 1,
+              "trades": 18
+            },
+            "4h": {
+              "cost_2x_positive": true,
+              "cost_3x_positive": true,
+              "max_drawdown": 0.3246311401262998,
+              "oos_return": 0.07365660641095051,
+              "profit_factor": 1.2800358008540533,
+              "return": 0.054574485312520515,
+              "score": 55.0,
+              "sharpe": 0.5826541989997928,
+              "stress_passes": 4,
+              "trades": 19
+            }
+          },
+          "worst_drawdown": 0.3246311401262998
+        },
+        "genome": {
+          "generation": 1,
+          "genome_id": "mean-reversion-g1-cf5cfd387c",
+          "params": {
+            "entry_z": -1.3,
+            "exit_z": 0.15,
+            "lookback": 22
+          },
+          "parent_id": "mean-reversion-g0-2326211c8f",
+          "strategy": "Mean Reversion"
+        },
+        "prosecution": {
+          "checks": {
+            "confirmations": true,
+            "cost_2x": true,
+            "primary_oos": true,
+            "score_floor": false,
+            "trade_count": true,
+            "worst_drawdown": false
+          },
+          "failed": [
+            "worst_drawdown",
+            "score_floor"
+          ],
+          "passed": false
+        }
+      },
+      "cycle": 82,
+      "family": "ETH:Mean Reversion",
+      "incumbent_after": "mean-reversion-g0-2326211c8f",
+      "incumbent_before": "mean-reversion-g0-2326211c8f",
+      "incumbent_score": 30.27,
+      "role_trace": [
+        {
+          "event": "incumbent_loaded",
+          "genome_id": "mean-reversion-g0-2326211c8f",
+          "role": "HUNTER"
+        },
+        {
+          "event": "memory_bias_loaded",
+          "memory_size": 536,
+          "parameter_votes": {
+            "entry_z": -125.93,
+            "exit_z": -27.74999999999999,
+            "lookback": 120.07000000000004
+          },
+          "role": "ARCHIVIST"
+        },
+        {
+          "event": "challengers_tested",
+          "passed": 0,
+          "role": "PROSECUTOR",
+          "tested": 6
+        },
+        {
+          "event": "KEEP_INCUMBENT",
+          "reason": "challenger failed prosecutor gates",
+          "role": "JUDGE",
+          "winner": "mean-reversion-g0-2326211c8f"
+        }
+      ],
+      "status": "ELIMINATED",
+      "strikes": 82
+    },
+    {
+      "best_challenger": {
+        "evaluation": {
+          "confirmations": 2,
+          "genome": {
+            "generation": 2,
+            "genome_id": "breakout-g2-c52e611900",
+            "params": {
+              "entry": 24,
+              "exit": 19
+            },
+            "parent_id": "breakout-g1-79f4f2d842",
+            "strategy": "Breakout"
+          },
+          "primary_oos_return": 0.12082866304607887,
+          "primary_profit_factor": 1.2257619401028395,
+          "primary_trades": 8,
+          "score": 57.63,
+          "symbol": "ETH",
+          "timeframes": {
+            "15m": {
+              "cost_2x_positive": true,
+              "cost_3x_positive": true,
+              "max_drawdown": 0.07818136176203028,
+              "oos_return": 0.039555054756291286,
+              "profit_factor": 1.8610640053767582,
+              "return": 0.07474903107744102,
+              "score": 78.11,
+              "sharpe": 7.205202406697991,
+              "stress_passes": 4,
+              "trades": 9
+            },
+            "1h": {
+              "cost_2x_positive": true,
+              "cost_3x_positive": true,
+              "max_drawdown": 0.08497216592458867,
+              "oos_return": 0.12082866304607887,
+              "profit_factor": 1.2257619401028395,
+              "return": 0.050464833374230356,
+              "score": 76.21,
+              "sharpe": 1.5508039445307242,
+              "stress_passes": 4,
+              "trades": 8
+            },
+            "4h": {
+              "cost_2x_positive": false,
+              "cost_3x_positive": false,
+              "max_drawdown": 0.2843904523874372,
+              "oos_return": -0.09407701935190993,
+              "profit_factor": 0.07813656308865562,
+              "return": -0.24225409153294575,
+              "score": 0.0,
+              "sharpe": -2.58831669266534,
+              "stress_passes": 0,
+              "trades": 9
+            }
+          },
+          "worst_drawdown": 0.2843904523874372
+        },
+        "genome": {
+          "generation": 2,
+          "genome_id": "breakout-g2-c52e611900",
+          "params": {
+            "entry": 24,
+            "exit": 19
+          },
+          "parent_id": "breakout-g1-79f4f2d842",
+          "strategy": "Breakout"
+        },
+        "prosecution": {
+          "checks": {
+            "confirmations": true,
+            "cost_2x": true,
+            "primary_oos": true,
+            "score_floor": true,
+            "trade_count": true,
+            "worst_drawdown": false
+          },
+          "failed": [
+            "worst_drawdown"
+          ],
+          "passed": false
+        }
+      },
+      "cycle": 82,
+      "family": "ETH:Breakout",
+      "incumbent_after": "breakout-g1-79f4f2d842",
+      "incumbent_before": "breakout-g1-79f4f2d842",
+      "incumbent_score": 32.88,
+      "role_trace": [
+        {
+          "event": "incumbent_loaded",
+          "genome_id": "breakout-g1-79f4f2d842",
+          "role": "HUNTER"
+        },
+        {
+          "event": "memory_bias_loaded",
+          "memory_size": 542,
+          "parameter_votes": {
+            "entry": 278.09,
+            "exit": 71.98999999999998
+          },
+          "role": "ARCHIVIST"
+        },
+        {
+          "event": "challengers_tested",
+          "passed": 0,
+          "role": "PROSECUTOR",
+          "tested": 6
+        },
+        {
+          "event": "KEEP_INCUMBENT",
+          "reason": "challenger failed prosecutor gates",
+          "role": "JUDGE",
+          "winner": "breakout-g1-79f4f2d842"
+        }
+      ],
+      "status": "ELIMINATED",
+      "strikes": 69
     }
   ],
   "hall_of_fame": [
     {
-      "confirmations": 1,
+      "confirmations": 2,
       "family": "ETH:Trend",
       "genome": {
         "generation": 0,
@@ -14946,7 +14938,7 @@
         "parent_id": null,
         "strategy": "Trend"
       },
-      "score": 33.64,
+      "score": 57.25,
       "status": "ELIMINATED",
       "worst_drawdown": 0.2745781146077124
     },
@@ -14963,9 +14955,80 @@
         "parent_id": "breakout-g0-56f0cf29e4",
         "strategy": "Breakout"
       },
-      "score": 32.95,
+      "score": 32.88,
       "status": "ELIMINATED",
-      "worst_drawdown": 0.18903243510948253
+      "worst_drawdown": 0.2059612529980106
+    },
+    {
+      "confirmations": 1,
+      "family": "BTC:Momentum",
+      "genome": {
+        "generation": 1,
+        "genome_id": "momentum-g1-ba37e3522c",
+        "params": {
+          "lookback": 14,
+          "min_return": -0.002,
+          "slow": 64
+        },
+        "parent_id": "momentum-g0-42ed5f7974",
+        "strategy": "Momentum"
+      },
+      "score": 31.75,
+      "status": "ELIMINATED",
+      "worst_drawdown": 0.2734633459695168
+    },
+    {
+      "confirmations": 0,
+      "family": "ETH:Mean Reversion",
+      "genome": {
+        "generation": 0,
+        "genome_id": "mean-reversion-g0-2326211c8f",
+        "params": {
+          "entry_z": -1.15,
+          "exit_z": -0.05,
+          "lookback": 20
+        },
+        "parent_id": null,
+        "strategy": "Mean Reversion"
+      },
+      "score": 30.27,
+      "status": "ELIMINATED",
+      "worst_drawdown": 0.26507456417379516
+    },
+    {
+      "confirmations": 1,
+      "family": "ETH:Momentum",
+      "genome": {
+        "generation": 0,
+        "genome_id": "momentum-g0-42ed5f7974",
+        "params": {
+          "lookback": 22,
+          "min_return": 0.0,
+          "slow": 60
+        },
+        "parent_id": null,
+        "strategy": "Momentum"
+      },
+      "score": 29.34,
+      "status": "ELIMINATED",
+      "worst_drawdown": 0.2855918369456899
+    },
+    {
+      "confirmations": 1,
+      "family": "BTC:Breakout",
+      "genome": {
+        "generation": 1,
+        "genome_id": "breakout-g1-445e321ae6",
+        "params": {
+          "entry": 36,
+          "exit": 7
+        },
+        "parent_id": "breakout-g0-56f0cf29e4",
+        "strategy": "Breakout"
+      },
+      "score": 28.98,
+      "status": "ELIMINATED",
+      "worst_drawdown": 0.180149228739252
     },
     {
       "confirmations": 1,
@@ -14982,60 +15045,7 @@
       },
       "score": 27.99,
       "status": "ELIMINATED",
-      "worst_drawdown": 0.19146117536216622
-    },
-    {
-      "confirmations": 1,
-      "family": "ETH:Mean Reversion",
-      "genome": {
-        "generation": 0,
-        "genome_id": "mean-reversion-g0-2326211c8f",
-        "params": {
-          "entry_z": -1.15,
-          "exit_z": -0.05,
-          "lookback": 20
-        },
-        "parent_id": null,
-        "strategy": "Mean Reversion"
-      },
-      "score": 27.63,
-      "status": "ELIMINATED",
-      "worst_drawdown": 0.26507456417379516
-    },
-    {
-      "confirmations": 1,
-      "family": "BTC:Breakout",
-      "genome": {
-        "generation": 1,
-        "genome_id": "breakout-g1-445e321ae6",
-        "params": {
-          "entry": 36,
-          "exit": 7
-        },
-        "parent_id": "breakout-g0-56f0cf29e4",
-        "strategy": "Breakout"
-      },
-      "score": 27.23,
-      "status": "ELIMINATED",
-      "worst_drawdown": 0.180149228739252
-    },
-    {
-      "confirmations": 1,
-      "family": "ETH:Momentum",
-      "genome": {
-        "generation": 0,
-        "genome_id": "momentum-g0-42ed5f7974",
-        "params": {
-          "lookback": 22,
-          "min_return": 0.0,
-          "slow": 60
-        },
-        "parent_id": null,
-        "strategy": "Momentum"
-      },
-      "score": 18.59,
-      "status": "ELIMINATED",
-      "worst_drawdown": 0.276164987731364
+      "worst_drawdown": 0.191461175362167
     },
     {
       "confirmations": 0,
@@ -15051,27 +15061,9 @@
         "parent_id": null,
         "strategy": "Mean Reversion"
       },
-      "score": 16.68,
+      "score": 23.31,
       "status": "ELIMINATED",
       "worst_drawdown": 0.3956834874658891
-    },
-    {
-      "confirmations": 0,
-      "family": "BTC:Momentum",
-      "genome": {
-        "generation": 1,
-        "genome_id": "momentum-g1-ba37e3522c",
-        "params": {
-          "lookback": 14,
-          "min_return": -0.002,
-          "slow": 64
-        },
-        "parent_id": "momentum-g0-42ed5f7974",
-        "strategy": "Momentum"
-      },
-      "score": 9.77,
-      "status": "ELIMINATED",
-      "worst_drawdown": 0.2734633459695168
     }
   ],
   "incumbents": {
@@ -15088,33 +15080,33 @@
           "parent_id": "breakout-g0-56f0cf29e4",
           "strategy": "Breakout"
         },
-        "primary_oos_return": -0.020998922757049066,
-        "primary_profit_factor": 0.4283940517394759,
+        "primary_oos_return": -0.00613848852787946,
+        "primary_profit_factor": 0.44045810941735786,
         "primary_trades": 12,
-        "score": 27.23,
+        "score": 28.98,
         "symbol": "BTC",
         "timeframes": {
           "15m": {
             "cost_2x_positive": true,
             "cost_3x_positive": true,
-            "max_drawdown": 0.0334766260994086,
-            "oos_return": 0.0398945560272006,
-            "profit_factor": 1.7819079299305893,
-            "return": 0.04012040547008966,
+            "max_drawdown": 0.033476626099408824,
+            "oos_return": 0.02276470387395202,
+            "profit_factor": 2.8808920353815934,
+            "return": 0.0582003413837473,
             "score": 90.63,
-            "sharpe": 6.076266401935813,
+            "sharpe": 8.523195216209253,
             "stress_passes": 4,
             "trades": 10
           },
           "1h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.060231433510514854,
-            "oos_return": -0.020998922757049066,
-            "profit_factor": 0.4283940517394759,
-            "return": -0.04468687603705568,
+            "max_drawdown": 0.06023143351051474,
+            "oos_return": -0.00613848852787946,
+            "profit_factor": 0.44045810941735786,
+            "return": -0.043178051602698386,
             "score": 9.14,
-            "sharpe": -1.8291563158838524,
+            "sharpe": -1.6924496074251454,
             "stress_passes": 0,
             "trades": 12
           },
@@ -15122,12 +15114,12 @@
             "cost_2x_positive": false,
             "cost_3x_positive": false,
             "max_drawdown": 0.180149228739252,
-            "oos_return": -0.004940033228968077,
+            "oos_return": 0.03803944659437586,
             "profit_factor": 0.16644442128781228,
-            "return": -0.13334407463082865,
-            "score": 0.0,
-            "sharpe": -2.358693677368794,
-            "stress_passes": 0,
+            "return": -0.09591073181526255,
+            "score": 7.0,
+            "sharpe": -1.5224515199837034,
+            "stress_passes": 1,
             "trades": 7
           }
         },
@@ -15144,10 +15136,10 @@
         "parent_id": "breakout-g0-56f0cf29e4",
         "strategy": "Breakout"
       },
-      "last_cycle": 81,
+      "last_cycle": 82,
       "status": "ELIMINATED",
       "strategy": "Breakout",
-      "strikes": 69,
+      "strikes": 70,
       "symbol": "BTC"
     },
     "BTC:Mean Reversion": {
@@ -15164,41 +15156,41 @@
           "parent_id": null,
           "strategy": "Mean Reversion"
         },
-        "primary_oos_return": 0.016365876021562142,
-        "primary_profit_factor": 0.25936007059058513,
-        "primary_trades": 18,
-        "score": 16.68,
+        "primary_oos_return": 0.027658054421047407,
+        "primary_profit_factor": 0.25407903233454854,
+        "primary_trades": 17,
+        "score": 23.31,
         "symbol": "BTC",
         "timeframes": {
           "15m": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.04022147980656654,
-            "oos_return": 0.017942682482831707,
-            "profit_factor": 0.9209667063861641,
-            "return": -0.005115122401299632,
-            "score": 52.72,
-            "sharpe": -0.5785460693432013,
-            "stress_passes": 1,
-            "trades": 19
+            "max_drawdown": 0.031245214708807034,
+            "oos_return": 0.003784541232931149,
+            "profit_factor": 1.1670343733918025,
+            "return": 0.006155958991819421,
+            "score": 79.25,
+            "sharpe": 1.1129399378173233,
+            "stress_passes": 2,
+            "trades": 18
           },
           "1h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.320354842021939,
-            "oos_return": 0.016365876021562142,
-            "profit_factor": 0.25936007059058513,
-            "return": -0.25386581197738467,
+            "max_drawdown": 0.32035484202193787,
+            "oos_return": 0.027658054421047407,
+            "profit_factor": 0.25407903233454854,
+            "return": -0.2553062853809208,
             "score": 7.0,
-            "sharpe": -5.5783324693043586,
+            "sharpe": -5.694195456520552,
             "stress_passes": 1,
-            "trades": 18
+            "trades": 17
           },
           "4h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
             "max_drawdown": 0.3956834874658891,
-            "oos_return": -0.07172571419086016,
+            "oos_return": -0.11776618129029792,
             "profit_factor": 0.5343032342097714,
             "return": -0.2310648523261074,
             "score": 0.0,
@@ -15221,15 +15213,15 @@
         "parent_id": null,
         "strategy": "Mean Reversion"
       },
-      "last_cycle": 81,
+      "last_cycle": 82,
       "status": "ELIMINATED",
       "strategy": "Mean Reversion",
-      "strikes": 81,
+      "strikes": 82,
       "symbol": "BTC"
     },
     "BTC:Momentum": {
       "evaluation": {
-        "confirmations": 0,
+        "confirmations": 1,
         "genome": {
           "generation": 1,
           "genome_id": "momentum-g1-ba37e3522c",
@@ -15241,45 +15233,45 @@
           "parent_id": "momentum-g0-42ed5f7974",
           "strategy": "Momentum"
         },
-        "primary_oos_return": -0.02374129216486298,
-        "primary_profit_factor": 0.5193990683369456,
-        "primary_trades": 27,
-        "score": 9.77,
+        "primary_oos_return": 0.03090642630861762,
+        "primary_profit_factor": 0.5948045335410027,
+        "primary_trades": 26,
+        "score": 31.75,
         "symbol": "BTC",
         "timeframes": {
           "15m": {
-            "cost_2x_positive": false,
+            "cost_2x_positive": true,
             "cost_3x_positive": false,
-            "max_drawdown": 0.07429806016787877,
-            "oos_return": 0.04194198193047072,
-            "profit_factor": 0.8031675068419067,
-            "return": -0.010318382156251915,
-            "score": 39.06,
-            "sharpe": -0.9868344391999917,
-            "stress_passes": 1,
-            "trades": 31
+            "max_drawdown": 0.07429806016787843,
+            "oos_return": 0.03854754103011171,
+            "profit_factor": 1.3575247369925183,
+            "return": 0.04398826696973179,
+            "score": 73.2,
+            "sharpe": 4.713792244655119,
+            "stress_passes": 3,
+            "trades": 30
           },
           "1h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.11142313824340766,
-            "oos_return": -0.02374129216486298,
-            "profit_factor": 0.5193990683369456,
-            "return": -0.08380766120793481,
-            "score": 0.0,
-            "sharpe": -2.6512557741630585,
-            "stress_passes": 0,
-            "trades": 27
+            "max_drawdown": 0.0916867013275634,
+            "oos_return": 0.03090642630861762,
+            "profit_factor": 0.5948045335410027,
+            "return": -0.01898851896731335,
+            "score": 26.9,
+            "sharpe": -0.45692069055491114,
+            "stress_passes": 1,
+            "trades": 26
           },
           "4h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
             "max_drawdown": 0.2734633459695168,
-            "oos_return": -0.09218243308827134,
+            "oos_return": -0.05297120150092105,
             "profit_factor": 0.32978484393904406,
-            "return": -0.18380206323267356,
+            "return": -0.1485481449497582,
             "score": 0.0,
-            "sharpe": -3.026567541051777,
+            "sharpe": -2.24347868402565,
             "stress_passes": 0,
             "trades": 23
           }
@@ -15298,10 +15290,10 @@
         "parent_id": "momentum-g0-42ed5f7974",
         "strategy": "Momentum"
       },
-      "last_cycle": 81,
+      "last_cycle": 82,
       "status": "ELIMINATED",
       "strategy": "Momentum",
-      "strikes": 78,
+      "strikes": 79,
       "symbol": "BTC"
     },
     "BTC:Trend": {
@@ -15317,8 +15309,8 @@
           "parent_id": "trend-g2-1216cb7b79",
           "strategy": "Trend"
         },
-        "primary_oos_return": 0.0006082396508761967,
-        "primary_profit_factor": 0.16446111751804784,
+        "primary_oos_return": 0.07722490072550614,
+        "primary_profit_factor": 0.18396593271952302,
         "primary_trades": 6,
         "score": 27.99,
         "symbol": "BTC",
@@ -15326,41 +15318,41 @@
           "15m": {
             "cost_2x_positive": true,
             "cost_3x_positive": true,
-            "max_drawdown": 0.04047757417945119,
-            "oos_return": 0.05749448865533768,
-            "profit_factor": 3.0432857216824747,
-            "return": 0.07209984431472094,
+            "max_drawdown": 0.04047757417945175,
+            "oos_return": 0.05178828134102531,
+            "profit_factor": 6.306528589913776,
+            "return": 0.11189837871980046,
             "score": 88.67,
-            "sharpe": 7.763738334089757,
+            "sharpe": 11.317073855088402,
             "stress_passes": 4,
             "trades": 6
           },
           "1h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.14410716362274656,
-            "oos_return": 0.0006082396508761967,
-            "profit_factor": 0.16446111751804784,
-            "return": -0.06464023336355862,
+            "max_drawdown": 0.14410716362274667,
+            "oos_return": 0.07722490072550614,
+            "profit_factor": 0.18396593271952302,
+            "return": -0.015198732023644301,
             "score": 11.65,
-            "sharpe": -1.7674824477489772,
+            "sharpe": -0.269157454764405,
             "stress_passes": 1,
             "trades": 6
           },
           "4h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.19146117536216622,
-            "oos_return": -0.045970785250242896,
-            "profit_factor": 0.1519970942828736,
-            "return": -0.11455557955766271,
+            "max_drawdown": 0.191461175362167,
+            "oos_return": -0.0047635407067054825,
+            "profit_factor": 0.1524087887067946,
+            "return": -0.07577424410678002,
             "score": 0.0,
-            "sharpe": -1.7713924870460749,
+            "sharpe": -1.0466275544638548,
             "stress_passes": 0,
             "trades": 6
           }
         },
-        "worst_drawdown": 0.19146117536216622
+        "worst_drawdown": 0.191461175362167
       },
       "family": "BTC:Trend",
       "genome": {
@@ -15373,10 +15365,10 @@
         "parent_id": "trend-g2-1216cb7b79",
         "strategy": "Trend"
       },
-      "last_cycle": 81,
+      "last_cycle": 82,
       "status": "ELIMINATED",
       "strategy": "Trend",
-      "strikes": 72,
+      "strikes": 73,
       "symbol": "BTC"
     },
     "ETH:Breakout": {
@@ -15392,50 +15384,50 @@
           "parent_id": "breakout-g0-56f0cf29e4",
           "strategy": "Breakout"
         },
-        "primary_oos_return": 0.020636677896530786,
-        "primary_profit_factor": 0.4018291319313927,
+        "primary_oos_return": 0.03729986546041064,
+        "primary_profit_factor": 0.3737906275209915,
         "primary_trades": 12,
-        "score": 32.95,
+        "score": 32.88,
         "symbol": "ETH",
         "timeframes": {
           "15m": {
             "cost_2x_positive": true,
             "cost_3x_positive": true,
             "max_drawdown": 0.057057974973251824,
-            "oos_return": 0.05885896830427484,
-            "profit_factor": 3.3917865820410893,
-            "return": 0.14991463998164267,
+            "oos_return": 0.03352317800368354,
+            "profit_factor": 2.7482086087717468,
+            "return": 0.09787271490788041,
             "score": 84.02,
-            "sharpe": 13.319126944613837,
+            "sharpe": 9.515075993159057,
             "stress_passes": 4,
             "trades": 8
           },
           "1h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.10039084466510195,
-            "oos_return": 0.020636677896530786,
-            "profit_factor": 0.4018291319313927,
-            "return": -0.07017855568611364,
-            "score": 23.89,
-            "sharpe": -1.998031889998514,
+            "max_drawdown": 0.10088191366036858,
+            "oos_return": 0.03729986546041064,
+            "profit_factor": 0.3737906275209915,
+            "return": -0.06401129002434203,
+            "score": 23.75,
+            "sharpe": -1.7551092860899635,
             "stress_passes": 1,
             "trades": 12
           },
           "4h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.18903243510948253,
-            "oos_return": -0.05462844336910133,
+            "max_drawdown": 0.2059612529980106,
+            "oos_return": -0.05503835451454697,
             "profit_factor": 0.1138112354484024,
-            "return": -0.17100288921833473,
+            "return": -0.17136234064552025,
             "score": 0.0,
-            "sharpe": -2.048901930876474,
+            "sharpe": -1.9934300371291613,
             "stress_passes": 0,
             "trades": 8
           }
         },
-        "worst_drawdown": 0.18903243510948253
+        "worst_drawdown": 0.2059612529980106
       },
       "family": "ETH:Breakout",
       "genome": {
@@ -15448,15 +15440,15 @@
         "parent_id": "breakout-g0-56f0cf29e4",
         "strategy": "Breakout"
       },
-      "last_cycle": 81,
+      "last_cycle": 82,
       "status": "ELIMINATED",
       "strategy": "Breakout",
-      "strikes": 68,
+      "strikes": 69,
       "symbol": "ETH"
     },
     "ETH:Mean Reversion": {
       "evaluation": {
-        "confirmations": 1,
+        "confirmations": 0,
         "genome": {
           "generation": 0,
           "genome_id": "mean-reversion-g0-2326211c8f",
@@ -15468,46 +15460,46 @@
           "parent_id": null,
           "strategy": "Mean Reversion"
         },
-        "primary_oos_return": 0.008009915618462093,
-        "primary_profit_factor": 0.7059966129396482,
-        "primary_trades": 24,
-        "score": 27.63,
+        "primary_oos_return": 0.023091962415579426,
+        "primary_profit_factor": 0.6749548578575351,
+        "primary_trades": 23,
+        "score": 30.27,
         "symbol": "ETH",
         "timeframes": {
           "15m": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.05451507040435832,
-            "oos_return": 0.03364698273353506,
-            "profit_factor": 0.6314376365595936,
-            "return": -0.021720556735673524,
-            "score": 38.59,
-            "sharpe": -2.8965219293815734,
-            "stress_passes": 1,
-            "trades": 17
+            "max_drawdown": 0.038051770507928406,
+            "oos_return": 0.006985837960490571,
+            "profit_factor": 1.4394390198790858,
+            "return": 0.012777388766125775,
+            "score": 77.35,
+            "sharpe": 2.0395116817230514,
+            "stress_passes": 2,
+            "trades": 19
           },
           "1h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.1996744217467441,
-            "oos_return": 0.008009915618462093,
-            "profit_factor": 0.7059966129396482,
-            "return": -0.08178365142554245,
-            "score": 11.46,
-            "sharpe": -1.4349212636946977,
+            "max_drawdown": 0.19967442174674388,
+            "oos_return": 0.023091962415579426,
+            "profit_factor": 0.6749548578575351,
+            "return": -0.08884554480246576,
+            "score": 10.37,
+            "sharpe": -1.6267581439221932,
             "stress_passes": 1,
-            "trades": 24
+            "trades": 23
           },
           "4h": {
             "cost_2x_positive": true,
             "cost_3x_positive": false,
             "max_drawdown": 0.26507456417379516,
-            "oos_return": 0.03666989715081215,
+            "oos_return": -0.009669834419924417,
             "profit_factor": 1.2171285673360686,
             "return": 0.053588296612080866,
-            "score": 49.0,
+            "score": 23.0,
             "sharpe": 0.5754005089876858,
-            "stress_passes": 3,
+            "stress_passes": 2,
             "trades": 25
           }
         },
@@ -15525,10 +15517,10 @@
         "parent_id": null,
         "strategy": "Mean Reversion"
       },
-      "last_cycle": 81,
+      "last_cycle": 82,
       "status": "ELIMINATED",
       "strategy": "Mean Reversion",
-      "strikes": 81,
+      "strikes": 82,
       "symbol": "ETH"
     },
     "ETH:Momentum": {
@@ -15545,50 +15537,50 @@
           "parent_id": null,
           "strategy": "Momentum"
         },
-        "primary_oos_return": -0.0356945646994028,
-        "primary_profit_factor": 0.37675340207660035,
-        "primary_trades": 22,
-        "score": 18.59,
+        "primary_oos_return": 0.02590551573758737,
+        "primary_profit_factor": 0.46201803186606116,
+        "primary_trades": 20,
+        "score": 29.34,
         "symbol": "ETH",
         "timeframes": {
           "15m": {
             "cost_2x_positive": true,
-            "cost_3x_positive": true,
-            "max_drawdown": 0.09162162332313928,
-            "oos_return": 0.05202011653728045,
-            "profit_factor": 1.6805133536011847,
-            "return": 0.08087943463818692,
-            "score": 74.35,
-            "sharpe": 7.633633577750143,
-            "stress_passes": 4,
-            "trades": 20
+            "cost_3x_positive": false,
+            "max_drawdown": 0.09162162332313983,
+            "oos_return": 0.012565040331634192,
+            "profit_factor": 1.2799915448065864,
+            "return": 0.03284690839195625,
+            "score": 68.35,
+            "sharpe": 3.453795977403017,
+            "stress_passes": 3,
+            "trades": 25
           },
           "1h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.1436507277103789,
-            "oos_return": -0.0356945646994028,
-            "profit_factor": 0.37675340207660035,
-            "return": -0.1038651746319571,
-            "score": 0.0,
-            "sharpe": -3.0780891013748457,
-            "stress_passes": 0,
-            "trades": 22
+            "max_drawdown": 0.09816106855689133,
+            "oos_return": 0.02590551573758737,
+            "profit_factor": 0.46201803186606116,
+            "return": -0.055469490192274096,
+            "score": 24.51,
+            "sharpe": -1.5929733058651425,
+            "stress_passes": 1,
+            "trades": 20
           },
           "4h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
-            "max_drawdown": 0.276164987731364,
-            "oos_return": -0.11234552474892168,
-            "profit_factor": 0.17457466222053128,
-            "return": -0.2597340648156059,
+            "max_drawdown": 0.2855918369456899,
+            "oos_return": -0.09839123203770794,
+            "profit_factor": 0.1435972166206216,
+            "return": -0.2592253396311357,
             "score": 0.0,
-            "sharpe": -3.29835006965201,
+            "sharpe": -3.2093677789256865,
             "stress_passes": 0,
             "trades": 26
           }
         },
-        "worst_drawdown": 0.276164987731364
+        "worst_drawdown": 0.2855918369456899
       },
       "family": "ETH:Momentum",
       "genome": {
@@ -15602,15 +15594,15 @@
         "parent_id": null,
         "strategy": "Momentum"
       },
-      "last_cycle": 81,
+      "last_cycle": 82,
       "status": "ELIMINATED",
       "strategy": "Momentum",
-      "strikes": 81,
+      "strikes": 82,
       "symbol": "ETH"
     },
     "ETH:Trend": {
       "evaluation": {
-        "confirmations": 1,
+        "confirmations": 2,
         "genome": {
           "generation": 0,
           "genome_id": "trend-g0-c0b9781be1",
@@ -15621,45 +15613,45 @@
           "parent_id": null,
           "strategy": "Trend"
         },
-        "primary_oos_return": 0.07439241435915678,
-        "primary_profit_factor": 0.7920907588621081,
+        "primary_oos_return": 0.09910571325799067,
+        "primary_profit_factor": 1.1279440288058078,
         "primary_trades": 7,
-        "score": 33.64,
+        "score": 57.25,
         "symbol": "ETH",
         "timeframes": {
           "15m": {
             "cost_2x_positive": true,
             "cost_3x_positive": true,
-            "max_drawdown": 0.08361107723195571,
-            "oos_return": 0.07435679034310816,
-            "profit_factor": 2.194433186613717,
-            "return": 0.11606865619953655,
+            "max_drawdown": 0.0836110772319556,
+            "oos_return": 0.024827051145512202,
+            "profit_factor": 2.015984012776604,
+            "return": 0.08175507359203671,
             "score": 76.59,
-            "sharpe": 9.975624440551298,
+            "sharpe": 7.673851923432935,
             "stress_passes": 4,
             "trades": 7
           },
           "1h": {
-            "cost_2x_positive": false,
-            "cost_3x_positive": false,
-            "max_drawdown": 0.10888045679712133,
-            "oos_return": 0.07439241435915678,
-            "profit_factor": 0.7920907588621081,
-            "return": -0.004769676216303531,
-            "score": 28.99,
-            "sharpe": 0.07011543299283582,
-            "stress_passes": 1,
+            "cost_2x_positive": true,
+            "cost_3x_positive": true,
+            "max_drawdown": 0.08219326540588467,
+            "oos_return": 0.09910571325799067,
+            "profit_factor": 1.1279440288058078,
+            "return": 0.03811876724478491,
+            "score": 76.21,
+            "sharpe": 1.341736977320824,
+            "stress_passes": 4,
             "trades": 7
           },
           "4h": {
             "cost_2x_positive": false,
             "cost_3x_positive": false,
             "max_drawdown": 0.2745781146077124,
-            "oos_return": -0.05796703684154725,
+            "oos_return": -0.042587154561774754,
             "profit_factor": 0.193258697236139,
-            "return": -0.19357178821906718,
+            "return": -0.18040582540318617,
             "score": 0.0,
-            "sharpe": -2.1719735598440337,
+            "sharpe": -1.942038791197241,
             "stress_passes": 0,
             "trades": 7
           }
@@ -15677,975 +15669,15 @@
         "parent_id": null,
         "strategy": "Trend"
       },
-      "last_cycle": 81,
+      "last_cycle": 82,
       "status": "ELIMINATED",
       "strategy": "Trend",
-      "strikes": 81,
+      "strikes": 82,
       "symbol": "ETH"
     }
   },
-  "last_run_utc": "2026-12-24T08:46:15.378687+00:00",
+  "last_run_utc": "2026-12-25T08:57:07.516200+00:00",
   "memory": [
-    {
-      "changed": {
-        "fast": {
-          "from": 18,
-          "to": 14
-        },
-        "slow": {
-          "from": 55,
-          "to": 45
-        }
-      },
-      "child": "trend-g1-d3166085f3",
-      "drawdown_delta": 0.139019,
-      "parent": "trend-g0-c0b9781be1",
-      "promoted": false,
-      "score_delta": -0.8,
-      "strategy": "Trend"
-    },
-    {
-      "changed": {
-        "fast": {
-          "from": 18,
-          "to": 15
-        },
-        "slow": {
-          "from": 55,
-          "to": 45
-        }
-      },
-      "child": "trend-g1-87740be706",
-      "drawdown_delta": 0.148191,
-      "parent": "trend-g0-c0b9781be1",
-      "promoted": false,
-      "score_delta": -0.87,
-      "strategy": "Trend"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 22,
-          "to": 30
-        },
-        "min_return": {
-          "from": 0.0,
-          "to": 0.004
-        },
-        "slow": {
-          "from": 60,
-          "to": 56
-        }
-      },
-      "child": "momentum-g1-2aef0ceaab",
-      "drawdown_delta": -0.038166,
-      "parent": "momentum-g0-42ed5f7974",
-      "promoted": false,
-      "score_delta": 12.8,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 22,
-          "to": 30
-        },
-        "min_return": {
-          "from": 0.0,
-          "to": 0.004
-        },
-        "slow": {
-          "from": 60,
-          "to": 56
-        }
-      },
-      "child": "momentum-g1-2aef0ceaab",
-      "drawdown_delta": -0.038166,
-      "parent": "momentum-g0-42ed5f7974",
-      "promoted": false,
-      "score_delta": 12.8,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 22,
-          "to": 30
-        },
-        "min_return": {
-          "from": 0.0,
-          "to": -0.002
-        },
-        "slow": {
-          "from": 60,
-          "to": 64
-        }
-      },
-      "child": "momentum-g1-6aa9cd69d8",
-      "drawdown_delta": -0.027023,
-      "parent": "momentum-g0-42ed5f7974",
-      "promoted": false,
-      "score_delta": 5.65,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 22,
-          "to": 27
-        },
-        "min_return": {
-          "from": 0.0,
-          "to": 0.004
-        },
-        "slow": {
-          "from": 60,
-          "to": 48
-        }
-      },
-      "child": "momentum-g1-7990159ae4",
-      "drawdown_delta": -0.016397,
-      "parent": "momentum-g0-42ed5f7974",
-      "promoted": false,
-      "score_delta": 1.91,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 22,
-          "to": 25
-        },
-        "min_return": {
-          "from": 0.0,
-          "to": 0.004
-        },
-        "slow": {
-          "from": 60,
-          "to": 48
-        }
-      },
-      "child": "momentum-g1-84130ff8d3",
-      "drawdown_delta": 0.014504,
-      "parent": "momentum-g0-42ed5f7974",
-      "promoted": false,
-      "score_delta": 1.33,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 22,
-          "to": 19
-        },
-        "min_return": {
-          "from": 0.0,
-          "to": -0.002
-        },
-        "slow": {
-          "from": 60,
-          "to": 64
-        }
-      },
-      "child": "momentum-g1-8c1b21b6ee",
-      "drawdown_delta": -0.044869,
-      "parent": "momentum-g0-42ed5f7974",
-      "promoted": false,
-      "score_delta": 0.0,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -1.4
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": 0.15
-        },
-        "lookback": {
-          "from": 20,
-          "to": 28
-        }
-      },
-      "child": "mean-reversion-g1-51e1d5e03f",
-      "drawdown_delta": 0.054804,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": -2.03,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -1.4
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": 0.05
-        },
-        "lookback": {
-          "from": 20,
-          "to": 24
-        }
-      },
-      "child": "mean-reversion-g1-6a4d2dc673",
-      "drawdown_delta": 0.025662,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": -3.5,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -1.0
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": 0.05
-        },
-        "lookback": {
-          "from": 20,
-          "to": 28
-        }
-      },
-      "child": "mean-reversion-g1-96d05a669e",
-      "drawdown_delta": 0.071919,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": -6.6,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -0.9
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": -0.15
-        },
-        "lookback": {
-          "from": 20,
-          "to": 24
-        }
-      },
-      "child": "mean-reversion-g1-97ad7df43c",
-      "drawdown_delta": 0.094697,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": -7.27,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -0.9
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": 0.15
-        },
-        "lookback": {
-          "from": 20,
-          "to": 24
-        }
-      },
-      "child": "mean-reversion-g1-fe2f49fbe5",
-      "drawdown_delta": 0.110879,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": -9.96,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -1.0
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": 0.05
-        },
-        "lookback": {
-          "from": 20,
-          "to": 24
-        }
-      },
-      "child": "mean-reversion-g1-f2e7c38aa6",
-      "drawdown_delta": 0.076827,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": -10.8,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 28,
-          "to": 32
-        },
-        "exit": {
-          "from": 16,
-          "to": 10
-        }
-      },
-      "child": "breakout-g2-f023abfd11",
-      "drawdown_delta": -0.045691,
-      "parent": "breakout-g1-79f4f2d842",
-      "promoted": false,
-      "score_delta": 14.93,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 28,
-          "to": 40
-        },
-        "exit": {
-          "from": 16,
-          "to": 13
-        }
-      },
-      "child": "breakout-g2-d680c93f3b",
-      "drawdown_delta": -0.002667,
-      "parent": "breakout-g1-79f4f2d842",
-      "promoted": false,
-      "score_delta": 14.59,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 28,
-          "to": 16
-        },
-        "exit": {
-          "from": 16,
-          "to": 10
-        }
-      },
-      "child": "breakout-g2-e56ba4283b",
-      "drawdown_delta": 0.183729,
-      "parent": "breakout-g1-79f4f2d842",
-      "promoted": false,
-      "score_delta": 6.99,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 28,
-          "to": 16
-        },
-        "exit": {
-          "from": 16,
-          "to": 10
-        }
-      },
-      "child": "breakout-g2-e56ba4283b",
-      "drawdown_delta": 0.183729,
-      "parent": "breakout-g1-79f4f2d842",
-      "promoted": false,
-      "score_delta": 6.99,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 28,
-          "to": 32
-        },
-        "exit": {
-          "from": 16,
-          "to": 13
-        }
-      },
-      "child": "breakout-g2-b83d61947a",
-      "drawdown_delta": -0.038281,
-      "parent": "breakout-g1-79f4f2d842",
-      "promoted": false,
-      "score_delta": 3.7,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 28,
-          "to": 16
-        },
-        "exit": {
-          "from": 16,
-          "to": 22
-        }
-      },
-      "child": "breakout-g2-257fc6f307",
-      "drawdown_delta": 0.179918,
-      "parent": "breakout-g1-79f4f2d842",
-      "promoted": false,
-      "score_delta": -1.55,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "fast": {
-          "from": 27,
-          "to": 30
-        },
-        "slow": {
-          "from": 57,
-          "to": 62
-        }
-      },
-      "child": "trend-g4-a4afa18ff1",
-      "drawdown_delta": -0.049955,
-      "parent": "trend-g3-b376585e02",
-      "promoted": false,
-      "score_delta": 6.44,
-      "strategy": "Trend"
-    },
-    {
-      "changed": {
-        "fast": {
-          "from": 27,
-          "to": 30
-        },
-        "slow": {
-          "from": 57,
-          "to": 62
-        }
-      },
-      "child": "trend-g4-a4afa18ff1",
-      "drawdown_delta": -0.049955,
-      "parent": "trend-g3-b376585e02",
-      "promoted": false,
-      "score_delta": 6.44,
-      "strategy": "Trend"
-    },
-    {
-      "changed": {
-        "fast": {
-          "from": 27,
-          "to": 23
-        },
-        "slow": {
-          "from": 57,
-          "to": 50
-        }
-      },
-      "child": "trend-g4-3213894803",
-      "drawdown_delta": -0.038982,
-      "parent": "trend-g3-b376585e02",
-      "promoted": false,
-      "score_delta": 1.33,
-      "strategy": "Trend"
-    },
-    {
-      "changed": {
-        "fast": {
-          "from": 27,
-          "to": 30
-        },
-        "slow": {
-          "from": 57,
-          "to": 47
-        }
-      },
-      "child": "trend-g4-3d44f30b6f",
-      "drawdown_delta": -0.009316,
-      "parent": "trend-g3-b376585e02",
-      "promoted": false,
-      "score_delta": 0.59,
-      "strategy": "Trend"
-    },
-    {
-      "changed": {
-        "fast": {
-          "from": 27,
-          "to": 29
-        },
-        "slow": {
-          "from": 57,
-          "to": 47
-        }
-      },
-      "child": "trend-g4-5c84b30f91",
-      "drawdown_delta": -0.033939,
-      "parent": "trend-g3-b376585e02",
-      "promoted": false,
-      "score_delta": 0.3,
-      "strategy": "Trend"
-    },
-    {
-      "changed": {
-        "fast": {
-          "from": 27,
-          "to": 24
-        },
-        "slow": {
-          "from": 57,
-          "to": 62
-        }
-      },
-      "child": "trend-g4-857da0a41d",
-      "drawdown_delta": -0.011737,
-      "parent": "trend-g3-b376585e02",
-      "promoted": false,
-      "score_delta": -0.51,
-      "strategy": "Trend"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 14,
-          "to": 11
-        },
-        "min_return": {
-          "from": -0.002,
-          "to": 0.002
-        },
-        "slow": {
-          "from": 64,
-          "to": 68
-        }
-      },
-      "child": "momentum-g2-fced3db374",
-      "drawdown_delta": -0.061796,
-      "parent": "momentum-g1-ba37e3522c",
-      "promoted": false,
-      "score_delta": 7.4,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 14,
-          "to": 17
-        },
-        "min_return": {
-          "from": -0.002,
-          "to": 0.0
-        },
-        "slow": {
-          "from": 64,
-          "to": 52
-        }
-      },
-      "child": "momentum-g2-2dfab27d50",
-      "drawdown_delta": 0.014781,
-      "parent": "momentum-g1-ba37e3522c",
-      "promoted": false,
-      "score_delta": 1.92,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 14,
-          "to": 17
-        },
-        "min_return": {
-          "from": -0.002,
-          "to": -0.004
-        },
-        "slow": {
-          "from": 64,
-          "to": 68
-        }
-      },
-      "child": "momentum-g2-fb57eb0259",
-      "drawdown_delta": -0.057182,
-      "parent": "momentum-g1-ba37e3522c",
-      "promoted": false,
-      "score_delta": -0.1,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 14,
-          "to": 9
-        },
-        "min_return": {
-          "from": -0.002,
-          "to": 0.002
-        },
-        "slow": {
-          "from": 64,
-          "to": 68
-        }
-      },
-      "child": "momentum-g2-3a3d102c20",
-      "drawdown_delta": -0.069149,
-      "parent": "momentum-g1-ba37e3522c",
-      "promoted": false,
-      "score_delta": -1.03,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 14,
-          "to": 6
-        },
-        "min_return": {
-          "from": -0.002,
-          "to": 0.002
-        },
-        "slow": {
-          "from": 64,
-          "to": 56
-        }
-      },
-      "child": "momentum-g2-4cd7467085",
-      "drawdown_delta": 0.009886,
-      "parent": "momentum-g1-ba37e3522c",
-      "promoted": false,
-      "score_delta": -3.38,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "lookback": {
-          "from": 14,
-          "to": 22
-        },
-        "min_return": {
-          "from": -0.002,
-          "to": 0.0
-        },
-        "slow": {
-          "from": 64,
-          "to": 52
-        }
-      },
-      "child": "momentum-g2-4ca5f3305a",
-      "drawdown_delta": 0.026718,
-      "parent": "momentum-g1-ba37e3522c",
-      "promoted": false,
-      "score_delta": -9.52,
-      "strategy": "Momentum"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -1.4
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": 0.05
-        },
-        "lookback": {
-          "from": 20,
-          "to": 28
-        }
-      },
-      "child": "mean-reversion-g1-6ffa7f7b36",
-      "drawdown_delta": -0.015463,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": 8.94,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -1.4
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": 0.15
-        },
-        "lookback": {
-          "from": 20,
-          "to": 28
-        }
-      },
-      "child": "mean-reversion-g1-51e1d5e03f",
-      "drawdown_delta": -0.015632,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": 8.28,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -1.3
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": -0.15
-        },
-        "lookback": {
-          "from": 20,
-          "to": 22
-        }
-      },
-      "child": "mean-reversion-g1-4c88d6374b",
-      "drawdown_delta": -0.020741,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": 2.66,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -1.0
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": -0.25
-        },
-        "lookback": {
-          "from": 20,
-          "to": 28
-        }
-      },
-      "child": "mean-reversion-g1-c1947f7442",
-      "drawdown_delta": 0.00329,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": 2.6,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -1.3
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": 0.15
-        },
-        "lookback": {
-          "from": 20,
-          "to": 24
-        }
-      },
-      "child": "mean-reversion-g1-1e8a940940",
-      "drawdown_delta": -0.005684,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": 1.9,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry_z": {
-          "from": -1.15,
-          "to": -1.3
-        },
-        "exit_z": {
-          "from": -0.05,
-          "to": 0.15
-        },
-        "lookback": {
-          "from": 20,
-          "to": 12
-        }
-      },
-      "child": "mean-reversion-g1-9ce4af5b37",
-      "drawdown_delta": -0.029564,
-      "parent": "mean-reversion-g0-2326211c8f",
-      "promoted": false,
-      "score_delta": -1.71,
-      "strategy": "Mean Reversion"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 36,
-          "to": 48
-        },
-        "exit": {
-          "from": 7,
-          "to": 4
-        }
-      },
-      "child": "breakout-g2-70e6a3160f",
-      "drawdown_delta": -0.074117,
-      "parent": "breakout-g1-445e321ae6",
-      "promoted": false,
-      "score_delta": 6.63,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 36,
-          "to": 40
-        },
-        "exit": {
-          "from": 7,
-          "to": 4
-        }
-      },
-      "child": "breakout-g2-c1aa90b913",
-      "drawdown_delta": -0.055529,
-      "parent": "breakout-g1-445e321ae6",
-      "promoted": false,
-      "score_delta": 6.35,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 36,
-          "to": 44
-        },
-        "exit": {
-          "from": 7,
-          "to": 4
-        }
-      },
-      "child": "breakout-g2-e5ce00fa46",
-      "drawdown_delta": -0.055599,
-      "parent": "breakout-g1-445e321ae6",
-      "promoted": false,
-      "score_delta": 4.04,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 36,
-          "to": 40
-        },
-        "exit": {
-          "from": 7,
-          "to": 10
-        }
-      },
-      "child": "breakout-g2-66b2de98b4",
-      "drawdown_delta": -0.025293,
-      "parent": "breakout-g1-445e321ae6",
-      "promoted": false,
-      "score_delta": 0.33,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 36,
-          "to": 44
-        },
-        "exit": {
-          "from": 7,
-          "to": 10
-        }
-      },
-      "child": "breakout-g2-019f0f086f",
-      "drawdown_delta": -0.018845,
-      "parent": "breakout-g1-445e321ae6",
-      "promoted": false,
-      "score_delta": -1.68,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "entry": {
-          "from": 36,
-          "to": 44
-        },
-        "exit": {
-          "from": 7,
-          "to": 10
-        }
-      },
-      "child": "breakout-g2-019f0f086f",
-      "drawdown_delta": -0.018845,
-      "parent": "breakout-g1-445e321ae6",
-      "promoted": false,
-      "score_delta": -1.68,
-      "strategy": "Breakout"
-    },
-    {
-      "changed": {
-        "fast": {
-          "from": 18,
-          "to": 20
-        },
-        "slow": {
-          "from": 55,
-          "to": 45
-        }
-      },
-      "child": "trend-g1-9a17aa58d3",
-      "drawdown_delta": 0.033838,
-      "parent": "trend-g0-c0b9781be1",
-      "promoted": false,
-      "score_delta": 11.7,
-      "strategy": "Trend"
-    },
-    {
-      "changed": {
-        "fast": {
-          "from": 18,
-          "to": 20
-        },
-        "slow": {
-          "from": 55,
-          "to": 62
-        }
-      },
-      "child": "trend-g1-a033667d64",
-      "drawdown_delta": 0.023642,
-      "parent": "trend-g0-c0b9781be1",
-      "promoted": false,
-      "score_delta": 2.3,
-      "strategy": "Trend"
-    },
-    {
-      "changed": {
-        "fast": {
-          "from": 18,
-          "to": 21
-        },
-        "slow": {
-          "from": 55,
-          "to": 50
-        }
-      },
-      "child": "trend-g1-f3d7a426af",
-      "drawdown_delta": 0.04733,
-      "parent": "trend-g0-c0b9781be1",
-      "promoted": false,
-      "score_delta": -1.03,
-      "strategy": "Trend"
-    },
-    {
-      "changed": {
-        "fast": {
-          "from": 18,
-          "to": 21
-        },
-        "slow": {
-          "from": 55,
-          "to": 50
-        }
-      },
-      "child": "trend-g1-f3d7a426af",
-      "drawdown_delta": 0.04733,
-      "parent": "trend-g0-c0b9781be1",
-      "promoted": false,
-      "score_delta": -1.03,
-      "strategy": "Trend"
-    },
     {
       "changed": {
         "fast": {
@@ -25692,6 +24724,966 @@
       "parent": "breakout-g1-79f4f2d842",
       "promoted": false,
       "score_delta": 7.56,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 27,
+          "to": 25
+        },
+        "slow": {
+          "from": 57,
+          "to": 47
+        }
+      },
+      "child": "trend-g4-af4c0bc059",
+      "drawdown_delta": 0.001603,
+      "parent": "trend-g3-b376585e02",
+      "promoted": false,
+      "score_delta": 6.09,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 27,
+          "to": 25
+        },
+        "slow": {
+          "from": 57,
+          "to": 47
+        }
+      },
+      "child": "trend-g4-af4c0bc059",
+      "drawdown_delta": 0.001603,
+      "parent": "trend-g3-b376585e02",
+      "promoted": false,
+      "score_delta": 6.09,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 27,
+          "to": 30
+        },
+        "slow": {
+          "from": 57,
+          "to": 64
+        }
+      },
+      "child": "trend-g4-43f9d4c95a",
+      "drawdown_delta": -0.052754,
+      "parent": "trend-g3-b376585e02",
+      "promoted": false,
+      "score_delta": 4.97,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 27,
+          "to": 24
+        },
+        "slow": {
+          "from": 57,
+          "to": 64
+        }
+      },
+      "child": "trend-g4-7a9c93cbff",
+      "drawdown_delta": -0.036254,
+      "parent": "trend-g3-b376585e02",
+      "promoted": false,
+      "score_delta": 3.54,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 27,
+          "to": 31
+        },
+        "slow": {
+          "from": 57,
+          "to": 50
+        }
+      },
+      "child": "trend-g4-60318ffcd2",
+      "drawdown_delta": -0.018975,
+      "parent": "trend-g3-b376585e02",
+      "promoted": false,
+      "score_delta": 1.34,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 27,
+          "to": 31
+        },
+        "slow": {
+          "from": 57,
+          "to": 67
+        }
+      },
+      "child": "trend-g4-b120626b33",
+      "drawdown_delta": -0.03373,
+      "parent": "trend-g3-b376585e02",
+      "promoted": false,
+      "score_delta": -0.45,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 14,
+          "to": 6
+        },
+        "min_return": {
+          "from": -0.002,
+          "to": 0.002
+        },
+        "slow": {
+          "from": 64,
+          "to": 68
+        }
+      },
+      "child": "momentum-g2-6ae6382fac",
+      "drawdown_delta": -0.068498,
+      "parent": "momentum-g1-ba37e3522c",
+      "promoted": false,
+      "score_delta": 10.52,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 14,
+          "to": 6
+        },
+        "min_return": {
+          "from": -0.002,
+          "to": 0.0
+        },
+        "slow": {
+          "from": 64,
+          "to": 72
+        }
+      },
+      "child": "momentum-g2-15b6ca27b4",
+      "drawdown_delta": -0.083751,
+      "parent": "momentum-g1-ba37e3522c",
+      "promoted": false,
+      "score_delta": -12.72,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 14,
+          "to": 17
+        },
+        "min_return": {
+          "from": -0.002,
+          "to": -0.006
+        },
+        "slow": {
+          "from": 64,
+          "to": 76
+        }
+      },
+      "child": "momentum-g2-1f7daa6960",
+      "drawdown_delta": -0.071672,
+      "parent": "momentum-g1-ba37e3522c",
+      "promoted": false,
+      "score_delta": -13.15,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 14,
+          "to": 19
+        },
+        "min_return": {
+          "from": -0.002,
+          "to": 0.002
+        },
+        "slow": {
+          "from": 64,
+          "to": 68
+        }
+      },
+      "child": "momentum-g2-87aae33986",
+      "drawdown_delta": -0.06278,
+      "parent": "momentum-g1-ba37e3522c",
+      "promoted": false,
+      "score_delta": -17.01,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 14,
+          "to": 19
+        },
+        "min_return": {
+          "from": -0.002,
+          "to": 0.0
+        },
+        "slow": {
+          "from": 64,
+          "to": 76
+        }
+      },
+      "child": "momentum-g2-e4fc97eb73",
+      "drawdown_delta": -0.073839,
+      "parent": "momentum-g1-ba37e3522c",
+      "promoted": false,
+      "score_delta": -17.89,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 14,
+          "to": 22
+        },
+        "min_return": {
+          "from": -0.002,
+          "to": 0.002
+        },
+        "slow": {
+          "from": 64,
+          "to": 76
+        }
+      },
+      "child": "momentum-g2-e7c61e25a6",
+      "drawdown_delta": -0.072486,
+      "parent": "momentum-g1-ba37e3522c",
+      "promoted": false,
+      "score_delta": -21.21,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -1.3
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": 0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 22
+        }
+      },
+      "child": "mean-reversion-g1-cf5cfd387c",
+      "drawdown_delta": -0.035485,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": 3.43,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -1.4
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": -0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 24
+        }
+      },
+      "child": "mean-reversion-g1-31f3a988cc",
+      "drawdown_delta": -0.047629,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": 3.43,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -1.3
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": 0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 22
+        }
+      },
+      "child": "mean-reversion-g1-cf5cfd387c",
+      "drawdown_delta": -0.035485,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": 3.43,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -0.9
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": 0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 28
+        }
+      },
+      "child": "mean-reversion-g1-09b5bd3c40",
+      "drawdown_delta": -0.009249,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": 2.98,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -1.4
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": 0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 28
+        }
+      },
+      "child": "mean-reversion-g1-51e1d5e03f",
+      "drawdown_delta": -0.015632,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": 1.93,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -1.0
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": -0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 16
+        }
+      },
+      "child": "mean-reversion-g1-56a0ba74e7",
+      "drawdown_delta": -0.010211,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": -14.02,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 36,
+          "to": 24
+        },
+        "exit": {
+          "from": 7,
+          "to": 13
+        }
+      },
+      "child": "breakout-g2-f64f3d1bc0",
+      "drawdown_delta": 0.049463,
+      "parent": "breakout-g1-445e321ae6",
+      "promoted": false,
+      "score_delta": 17.35,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 36,
+          "to": 48
+        },
+        "exit": {
+          "from": 7,
+          "to": 13
+        }
+      },
+      "child": "breakout-g2-6b5d094003",
+      "drawdown_delta": -0.067867,
+      "parent": "breakout-g1-445e321ae6",
+      "promoted": false,
+      "score_delta": 15.05,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 36,
+          "to": 48
+        },
+        "exit": {
+          "from": 7,
+          "to": 13
+        }
+      },
+      "child": "breakout-g2-6b5d094003",
+      "drawdown_delta": -0.067867,
+      "parent": "breakout-g1-445e321ae6",
+      "promoted": false,
+      "score_delta": 15.05,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 36,
+          "to": 28
+        },
+        "exit": {
+          "from": 7,
+          "to": 13
+        }
+      },
+      "child": "breakout-g2-1ed49fc134",
+      "drawdown_delta": 0.097902,
+      "parent": "breakout-g1-445e321ae6",
+      "promoted": false,
+      "score_delta": 9.86,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 36,
+          "to": 40
+        },
+        "exit": {
+          "from": 7,
+          "to": 4
+        }
+      },
+      "child": "breakout-g2-c1aa90b913",
+      "drawdown_delta": -0.096477,
+      "parent": "breakout-g1-445e321ae6",
+      "promoted": false,
+      "score_delta": 8.2,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 36,
+          "to": 44
+        },
+        "exit": {
+          "from": 7,
+          "to": 4
+        }
+      },
+      "child": "breakout-g2-e5ce00fa46",
+      "drawdown_delta": -0.081118,
+      "parent": "breakout-g1-445e321ae6",
+      "promoted": false,
+      "score_delta": 5.93,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 18,
+          "to": 14
+        },
+        "slow": {
+          "from": 55,
+          "to": 48
+        }
+      },
+      "child": "trend-g1-a4d1f3ede7",
+      "drawdown_delta": 0.090816,
+      "parent": "trend-g0-c0b9781be1",
+      "promoted": false,
+      "score_delta": -17.51,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 18,
+          "to": 16
+        },
+        "slow": {
+          "from": 55,
+          "to": 45
+        }
+      },
+      "child": "trend-g1-8b5e090b7a",
+      "drawdown_delta": 0.074042,
+      "parent": "trend-g0-c0b9781be1",
+      "promoted": false,
+      "score_delta": -24.98,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 18,
+          "to": 20
+        },
+        "slow": {
+          "from": 55,
+          "to": 50
+        }
+      },
+      "child": "trend-g1-e173e6bfe6",
+      "drawdown_delta": 0.052346,
+      "parent": "trend-g0-c0b9781be1",
+      "promoted": false,
+      "score_delta": -27.23,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 18,
+          "to": 16
+        },
+        "slow": {
+          "from": 55,
+          "to": 48
+        }
+      },
+      "child": "trend-g1-7f070de51f",
+      "drawdown_delta": 0.084526,
+      "parent": "trend-g0-c0b9781be1",
+      "promoted": false,
+      "score_delta": -29.15,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 18,
+          "to": 20
+        },
+        "slow": {
+          "from": 55,
+          "to": 60
+        }
+      },
+      "child": "trend-g1-b69702e710",
+      "drawdown_delta": 0.033423,
+      "parent": "trend-g0-c0b9781be1",
+      "promoted": false,
+      "score_delta": -29.63,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "fast": {
+          "from": 18,
+          "to": 15
+        },
+        "slow": {
+          "from": 55,
+          "to": 65
+        }
+      },
+      "child": "trend-g1-2d52fab112",
+      "drawdown_delta": -0.02899,
+      "parent": "trend-g0-c0b9781be1",
+      "promoted": false,
+      "score_delta": -33.0,
+      "strategy": "Trend"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 22,
+          "to": 27
+        },
+        "min_return": {
+          "from": 0.0,
+          "to": 0.002
+        },
+        "slow": {
+          "from": 60,
+          "to": 56
+        }
+      },
+      "child": "momentum-g1-e0ffc63cc7",
+      "drawdown_delta": -0.099258,
+      "parent": "momentum-g0-42ed5f7974",
+      "promoted": false,
+      "score_delta": 25.49,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 22,
+          "to": 17
+        },
+        "min_return": {
+          "from": 0.0,
+          "to": 0.004
+        },
+        "slow": {
+          "from": 60,
+          "to": 56
+        }
+      },
+      "child": "momentum-g1-11b3d5dc79",
+      "drawdown_delta": -0.007419,
+      "parent": "momentum-g0-42ed5f7974",
+      "promoted": false,
+      "score_delta": 2.7,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 22,
+          "to": 27
+        },
+        "min_return": {
+          "from": 0.0,
+          "to": 0.002
+        },
+        "slow": {
+          "from": 60,
+          "to": 72
+        }
+      },
+      "child": "momentum-g1-24264ba80f",
+      "drawdown_delta": -0.110904,
+      "parent": "momentum-g0-42ed5f7974",
+      "promoted": false,
+      "score_delta": -4.41,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 22,
+          "to": 25
+        },
+        "min_return": {
+          "from": 0.0,
+          "to": 0.002
+        },
+        "slow": {
+          "from": 60,
+          "to": 72
+        }
+      },
+      "child": "momentum-g1-4b07c518c3",
+      "drawdown_delta": 0.004134,
+      "parent": "momentum-g0-42ed5f7974",
+      "promoted": false,
+      "score_delta": -8.98,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 22,
+          "to": 25
+        },
+        "min_return": {
+          "from": 0.0,
+          "to": 0.004
+        },
+        "slow": {
+          "from": 60,
+          "to": 72
+        }
+      },
+      "child": "momentum-g1-2afe767888",
+      "drawdown_delta": -0.007611,
+      "parent": "momentum-g0-42ed5f7974",
+      "promoted": false,
+      "score_delta": -11.45,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "lookback": {
+          "from": 22,
+          "to": 19
+        },
+        "min_return": {
+          "from": 0.0,
+          "to": -0.002
+        },
+        "slow": {
+          "from": 60,
+          "to": 64
+        }
+      },
+      "child": "momentum-g1-8c1b21b6ee",
+      "drawdown_delta": -0.001873,
+      "parent": "momentum-g0-42ed5f7974",
+      "promoted": false,
+      "score_delta": -12.44,
+      "strategy": "Momentum"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -1.3
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": 0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 22
+        }
+      },
+      "child": "mean-reversion-g1-cf5cfd387c",
+      "drawdown_delta": 0.059557,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": 8.45,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -1.3
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": 0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 22
+        }
+      },
+      "child": "mean-reversion-g1-cf5cfd387c",
+      "drawdown_delta": 0.059557,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": 8.45,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -1.4
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": -0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 24
+        }
+      },
+      "child": "mean-reversion-g1-31f3a988cc",
+      "drawdown_delta": 0.01528,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": 3.87,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -0.9
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": 0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 28
+        }
+      },
+      "child": "mean-reversion-g1-09b5bd3c40",
+      "drawdown_delta": 0.067548,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": 2.18,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -1.4
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": 0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 28
+        }
+      },
+      "child": "mean-reversion-g1-51e1d5e03f",
+      "drawdown_delta": 0.054804,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": -0.04,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry_z": {
+          "from": -1.15,
+          "to": -1.0
+        },
+        "exit_z": {
+          "from": -0.05,
+          "to": -0.15
+        },
+        "lookback": {
+          "from": 20,
+          "to": 16
+        }
+      },
+      "child": "mean-reversion-g1-56a0ba74e7",
+      "drawdown_delta": 0.095877,
+      "parent": "mean-reversion-g0-2326211c8f",
+      "promoted": false,
+      "score_delta": -17.9,
+      "strategy": "Mean Reversion"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 28,
+          "to": 24
+        },
+        "exit": {
+          "from": 16,
+          "to": 19
+        }
+      },
+      "child": "breakout-g2-c52e611900",
+      "drawdown_delta": 0.078429,
+      "parent": "breakout-g1-79f4f2d842",
+      "promoted": false,
+      "score_delta": 24.75,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 28,
+          "to": 24
+        },
+        "exit": {
+          "from": 16,
+          "to": 19
+        }
+      },
+      "child": "breakout-g2-c52e611900",
+      "drawdown_delta": 0.078429,
+      "parent": "breakout-g1-79f4f2d842",
+      "promoted": false,
+      "score_delta": 24.75,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 28,
+          "to": 36
+        },
+        "exit": {
+          "from": 16,
+          "to": 19
+        }
+      },
+      "child": "breakout-g2-fb018619c8",
+      "drawdown_delta": 0.017449,
+      "parent": "breakout-g1-79f4f2d842",
+      "promoted": false,
+      "score_delta": 21.93,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 28,
+          "to": 40
+        },
+        "exit": {
+          "from": 16,
+          "to": 19
+        }
+      },
+      "child": "breakout-g2-29dc48821a",
+      "drawdown_delta": 0.019021,
+      "parent": "breakout-g1-79f4f2d842",
+      "promoted": false,
+      "score_delta": 16.85,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 28,
+          "to": 40
+        },
+        "exit": {
+          "from": 16,
+          "to": 10
+        }
+      },
+      "child": "breakout-g2-66b2de98b4",
+      "drawdown_delta": -0.004954,
+      "parent": "breakout-g1-79f4f2d842",
+      "promoted": false,
+      "score_delta": 8.02,
+      "strategy": "Breakout"
+    },
+    {
+      "changed": {
+        "entry": {
+          "from": 28,
+          "to": 32
+        },
+        "exit": {
+          "from": 16,
+          "to": 13
+        }
+      },
+      "child": "breakout-g2-b83d61947a",
+      "drawdown_delta": -0.034641,
+      "parent": "breakout-g1-79f4f2d842",
+      "promoted": false,
+      "score_delta": -6.12,
       "strategy": "Breakout"
     }
   ],
